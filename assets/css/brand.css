@@ -228,6 +228,436 @@ a:hover { color: var(--dc-blue-mid); }
 	font-style: normal;
 }
 
+/* Qualifica sotto il nome: "Information Engineer" */
+.dc-role {
+	font-family: var(--dc-font-title);
+	font-weight: 400;
+	font-size: 1.05em;
+	color: var(--dc-gray);
+	letter-spacing: 0.02em;
+	margin: -0.3em 0 0.9em 0;
+	text-align: left;
+}
+
+/* Posizionamento in evidenza: "Digital Risk, Technology & Governance" */
+.dc-position {
+	font-family: var(--dc-font-title);
+	font-weight: 600;
+	font-size: 1.5em;
+	line-height: 1.3;
+	color: var(--dc-navy);
+	margin: 0 0 0.9em 0;
+	text-align: left;
+}
+
+/* I cinque ambiti di rischio, come sequenza di pastiglie */
+.dc-pillars {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5em;
+	margin: 1.5em 0 0 0;
+	padding: 0;
+	list-style: none;
+	text-align: left;
+}
+
+.dc-pillars li {
+	font-family: var(--dc-font-title);
+	font-weight: 500;
+	font-size: 0.82em;
+	letter-spacing: 0.01em;
+	color: var(--dc-blue);
+	background: rgba(27, 79, 156, 0.07);
+	box-shadow: inset 0 0 0 1px rgba(27, 79, 156, 0.18);
+	border-radius: 999px;
+	padding: 0.45em 1em;
+	white-space: nowrap;
+}
+
+/* --------------------------------------------------------------------------
+   3bis. Blocchi di testo discorsivo (manifesto, prospettiva integrata)
+   -------------------------------------------------------------------------- */
+
+.dc-prose {
+	max-width: 46em;
+	margin: 0 auto;
+	text-align: left;
+	font-size: 1.02em;
+	line-height: 1.78;
+}
+
+.dc-prose p { margin-bottom: 1.1em; }
+
+.dc-prose p:last-child { margin-bottom: 0; }
+
+/* La frase-chiave isolata: "Il rischio non appartiene a una singola funzione." */
+.dc-statement {
+	font-family: var(--dc-font-title);
+	font-weight: 600;
+	font-size: 1.22em;
+	line-height: 1.45;
+	color: var(--dc-navy);
+	margin: 0 0 1.4em 0;
+}
+
+/* La catena obiettivi -> decisione: si legge come un percorso, e su schermi
+   stretti va a capo invece di sfondare la riga */
+.dc-chain {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.45em 0.7em;
+	margin: 1.6em 0;
+	padding: 1.2em 1.4em;
+	background: var(--dc-light);
+	border-left: 3px solid var(--dc-blue);
+	border-radius: 8px;
+	font-family: var(--dc-font-title);
+	font-weight: 500;
+	font-size: 0.92em;
+	line-height: 1.4;
+}
+
+.dc-chain span { color: var(--dc-navy); }
+
+.dc-chain i {
+	font-style: normal;
+	color: var(--dc-blue-mid);
+	font-weight: 600;
+}
+
+/* variante scura, per la catena dentro una sezione navy */
+.wrapper.style4 .dc-chain {
+	background: rgba(255, 255, 255, 0.05);
+	border-left-color: var(--dc-blue-mid);
+}
+
+.wrapper.style4 .dc-chain span { color: rgba(255, 255, 255, 0.9); }
+
+/* --------------------------------------------------------------------------
+   3ter. Card delle aree di rischio (home) e blocchi in colonna
+   -------------------------------------------------------------------------- */
+
+/* Card cliccabile per intero, con la freccia che si sposta al passaggio */
+.dc-area {
+	display: flex;
+	flex-direction: column;
+	height: 100%;
+	padding: 1.9em 1.7em 1.6em 1.7em;
+	background: var(--dc-white);
+	border: 1px solid rgba(13, 27, 42, 0.07);
+	border-top: 3px solid var(--dc-blue);
+	border-radius: 10px;
+	box-shadow: 0 1px 3px rgba(13, 27, 42, 0.07), 0 8px 22px rgba(13, 27, 42, 0.05);
+	text-align: left;
+	text-decoration: none;
+	transition: transform .2s ease-in-out, box-shadow .2s ease-in-out;
+}
+
+.dc-area:hover {
+	transform: translateY(-3px);
+	box-shadow: 0 2px 6px rgba(13, 27, 42, 0.1), 0 14px 30px rgba(13, 27, 42, 0.1);
+}
+
+.dc-area h3 {
+	font-size: 1.12em;
+	margin: 0 0 0.5em 0;
+	line-height: 1.3;
+}
+
+.dc-area p {
+	font-size: 0.93em;
+	line-height: 1.65;
+	color: #4b515e;
+	margin: 0 0 1.2em 0;
+	flex-grow: 1;
+}
+
+.dc-area .dc-more {
+	font-family: var(--dc-font-title);
+	font-weight: 600;
+	font-size: 0.85em;
+	color: var(--dc-blue);
+	letter-spacing: 0.01em;
+}
+
+.dc-area .dc-more:after {
+	content: '\2192';
+	display: inline-block;
+	margin-left: 0.4em;
+	transition: transform .2s ease-in-out;
+}
+
+.dc-area:hover .dc-more:after { transform: translateX(4px); }
+
+/* --------------------------------------------------------------------------
+   3quater. Elenchi di attivita' su due colonne
+   -------------------------------------------------------------------------- */
+
+.dc-list {
+	columns: 2;
+	column-gap: 2.6em;
+	margin: 1.2em 0 0 0;
+	padding: 0;
+	list-style: none;
+	text-align: left;
+}
+
+.dc-list li {
+	position: relative;
+	padding-left: 1.1em;
+	margin-bottom: 0.55em;
+	font-size: 0.95em;
+	line-height: 1.55;
+	break-inside: avoid;
+}
+
+.dc-list li:before {
+	content: '';
+	position: absolute;
+	left: 0;
+	top: 0.62em;
+	width: 5px;
+	height: 5px;
+	border-radius: 50%;
+	background: var(--dc-blue-mid);
+}
+
+/* --------------------------------------------------------------------------
+   3quinquies. Sezione di un'area, nella pagina di dettaglio
+   -------------------------------------------------------------------------- */
+
+.dc-section {
+	max-width: 52em;
+	margin: 0 auto 3.4em auto;
+	padding-bottom: 3.4em;
+	border-bottom: 1px solid rgba(13, 27, 42, 0.09);
+	text-align: left;
+	/* la nav e' fissa: senza questo l'ancora finisce sotto la barra */
+	scroll-margin-top: 5em;
+}
+
+.dc-section:last-child {
+	border-bottom: 0;
+	margin-bottom: 0;
+	padding-bottom: 0;
+}
+
+.dc-section > h2 {
+	font-size: 1.6em;
+	margin-bottom: 0.5em;
+}
+
+.dc-section > h3 {
+	font-size: 1.15em;
+	margin: 2em 0 0.4em 0;
+}
+
+.dc-section p {
+	font-size: 1em;
+	line-height: 1.75;
+	margin-bottom: 1em;
+}
+
+/* la chiusa in corsivo che spiega l'obiettivo dell'area */
+.dc-aim {
+	margin-top: 1.5em;
+	padding: 1em 1.3em;
+	background: var(--dc-light);
+	border-radius: 8px;
+	font-size: 0.97em;
+	line-height: 1.7;
+	color: #3d4451;
+}
+
+.dc-aim strong { color: var(--dc-navy); font-weight: 600; }
+
+/* etichetta di una lista di ambiti: NIS2 · AI Act · GDPR ... */
+.dc-tags {
+	font-family: var(--dc-font-title);
+	font-weight: 600;
+	font-size: 1.02em;
+	color: var(--dc-blue);
+	margin: 1.2em 0;
+	line-height: 1.6;
+}
+
+/* --------------------------------------------------------------------------
+   3sexies. I cinque passi, dal rischio alla decisione
+   -------------------------------------------------------------------------- */
+
+.dc-steps {
+	counter-reset: dcstep;
+	max-width: 46em;
+	margin: 2em auto 0 auto;
+	padding: 0;
+	list-style: none;
+	text-align: left;
+}
+
+.dc-steps li {
+	counter-increment: dcstep;
+	position: relative;
+	padding: 0 0 1.7em 3.6em;
+	border-left: 2px solid rgba(27, 79, 156, 0.18);
+	margin-left: 1.15em;
+}
+
+.dc-steps li:last-child { border-left-color: transparent; padding-bottom: 0; }
+
+.dc-steps li:before {
+	content: counter(dcstep);
+	position: absolute;
+	left: -1.16em;
+	top: -0.15em;
+	width: 2.3em;
+	height: 2.3em;
+	border-radius: 50%;
+	background: var(--dc-blue);
+	color: var(--dc-white);
+	font-family: var(--dc-font-title);
+	font-weight: 600;
+	font-size: 0.92em;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.dc-steps h3 {
+	font-size: 1.08em;
+	margin: 0 0 0.3em 0;
+}
+
+.dc-steps p {
+	font-size: 0.96em;
+	line-height: 1.65;
+	margin: 0;
+	color: #4b515e;
+}
+
+/* --------------------------------------------------------------------------
+   3septies. Griglia di voci brevi (specializzazioni, modalita' d'intervento)
+   -------------------------------------------------------------------------- */
+
+.dc-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+	/* il tema imposta un align-items proprio sui discendenti di .container:
+	   senza stretch esplicito i box della stessa riga restano di altezze diverse */
+	align-items: stretch;
+	gap: 1.4em;
+	margin-top: 2em;
+	text-align: left;
+}
+
+.dc-grid .dc-item {
+	padding: 1.5em 1.6em;
+	background: var(--dc-white);
+	border: 1px solid rgba(13, 27, 42, 0.07);
+	border-radius: 10px;
+}
+
+.wrapper.style2 .dc-grid .dc-item { background: var(--dc-white); }
+
+.dc-grid .dc-item h3 {
+	font-size: 1.04em;
+	margin: 0 0 0.45em 0;
+	padding-left: 0.7em;
+	border-left: 3px solid var(--dc-blue);
+	line-height: 1.35;
+}
+
+.dc-grid .dc-item p {
+	font-size: 0.93em;
+	line-height: 1.65;
+	color: #4b515e;
+	margin: 0;
+}
+
+/* --------------------------------------------------------------------------
+   3octies. Intestazione delle pagine interne
+   -------------------------------------------------------------------------- */
+
+.dc-page-head {
+	background: var(--dc-navy);
+	padding: 4.2em 0 3.4em 0;
+	text-align: center;
+}
+
+.dc-page-head h1 {
+	color: var(--dc-white);
+	font-size: 2.1em;
+	margin-bottom: 0.4em;
+}
+
+.dc-page-head p {
+	color: rgba(255, 255, 255, 0.68);
+	max-width: 40em;
+	margin: 0 auto;
+	font-size: 1.04em;
+	line-height: 1.7;
+}
+
+.dc-page-head .dc-eyebrow {
+	font-family: var(--dc-font-title);
+	font-weight: 600;
+	font-size: 0.8em;
+	text-transform: uppercase;
+	letter-spacing: 0.12em;
+	color: var(--dc-blue-mid);
+	display: block;
+	margin-bottom: 0.9em;
+}
+
+/* indice delle sezioni, in cima alle pagine di dettaglio */
+.dc-toc {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 0.5em;
+	margin: 2em auto 0 auto;
+	padding: 0;
+	list-style: none;
+}
+
+.dc-toc li a {
+	display: block;
+	font-family: var(--dc-font-title);
+	font-weight: 500;
+	font-size: 0.83em;
+	color: rgba(255, 255, 255, 0.85);
+	background: rgba(255, 255, 255, 0.07);
+	box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.18);
+	border-radius: 999px;
+	padding: 0.5em 1.1em;
+	text-decoration: none;
+	transition: background-color .18s ease-in-out;
+}
+
+.dc-toc li a:hover {
+	background: var(--dc-blue);
+	color: var(--dc-white);
+	box-shadow: inset 0 0 0 1px var(--dc-blue-mid);
+}
+
+/* --------------------------------------------------------------------------
+   3nonies. Fascia di richiamo fra sezioni
+   -------------------------------------------------------------------------- */
+
+.dc-cta {
+	text-align: center;
+	padding: 3em 0;
+}
+
+.dc-cta h2 { font-size: 1.5em; margin-bottom: 0.5em; }
+
+.dc-cta p {
+	max-width: 38em;
+	margin: 0 auto 1.6em auto;
+	color: var(--dc-gray);
+	line-height: 1.7;
+}
+
 /* --------------------------------------------------------------------------
    4. Bottoni — piatti, senza i gradienti e le ombre inset del template
    -------------------------------------------------------------------------- */
@@ -560,9 +990,37 @@ ul.social li a:hover { top: -2px; }
 
 	#top h1 { font-size: 2em; }
 
-	#nav .nav-brand img { height: 28px; }
+	/* Il tema tiene il nav a `position: fixed` con `height: 3.5em`, ridotta a
+	   44px su mobile. Con il marchio piu' cinque voci il contenuto va a capo,
+	   esce dallo sfondo bianco e finisce sopra la sezione sottostante: sul
+	   navy delle pagine interne il testo diventa invisibile. Quindi altezza
+	   automatica, e il body compensa l'ingombro della barra su due righe. */
+	#nav {
+		height: auto;
+		line-height: 1.5;
+		padding: 0.5em 0;
+	}
 
-	#nav .container { flex-wrap: wrap; justify-content: center; }
+	body { padding-top: 5.2em; }
+
+	#nav .nav-brand img { height: 24px; }
+
+	#nav .nav-wordmark { font-size: 0.78em; }
+
+	#nav a {
+		height: auto;
+		line-height: 2;
+		padding: 0 0.55em;
+		font-size: 0.88em;
+	}
+
+	#nav .container {
+		flex-direction: column;
+		gap: 0.3em;
+		justify-content: center;
+	}
+
+	#nav ul { flex-wrap: wrap; justify-content: center; }
 
 	.dc-claim, .dc-lead { text-align: center; }
 
@@ -578,5 +1036,28 @@ ul.social li a:hover { top: -2px; }
 	.dc-creds .dc-creds-text { text-align: center; }
 
 	.box { height: auto; }
+
+	.dc-role, .dc-position { text-align: center; }
+
+	.dc-position { font-size: 1.28em; }
+
+	.dc-pillars { justify-content: center; }
+
+	/* le pastiglie hanno white-space: nowrap per non spezzare "Project &
+	   Product Risk" a meta': su schermi molto stretti serve concederglielo */
+	.dc-pillars li { white-space: normal; }
+
+	/* due colonne su 390px renderebbero righe di poche parole */
+	.dc-list { columns: 1; }
+
+	.dc-steps li { padding-left: 3.2em; }
+
+	.dc-section { padding-bottom: 2.4em; margin-bottom: 2.4em; }
+
+	.dc-page-head { padding: 3em 0 2.4em 0; }
+
+	.dc-page-head h1 { font-size: 1.65em; }
+
+	.dc-chain { font-size: 0.86em; padding: 1em; }
 
 }
