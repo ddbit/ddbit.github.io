@@ -29,8 +29,8 @@ const talks = [
     {
         "Anno": "2026",
         "Titolo": "Sicurezza dei sistemi e rischi legati all'utilizzo dell'AI",
-        "Evento": "",
-        "Organizzatore": "",
+        "Evento": "Scuola di Formazione dell'Ordine degli Ingegneri di Cagliari",
+        "Organizzatore": "Ordine degli Ingegneri di Cagliari",
         "Link": "",
         "Video": "",
         "Slide": "https://ddbit.github.io/slides/sicurezza-sistemi-rischi-ai.pdf"
