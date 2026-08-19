@@ -527,6 +527,99 @@ a:hover { color: var(--dc-blue-mid); }
 
 .dc-aim strong { color: var(--dc-navy); font-weight: 600; }
 
+/* Elenco brevetti: una voce per titolo concesso, con numero e ufficio */
+.dc-patents {
+	list-style: none;
+	margin: 1.6em 0 0 0;
+	padding: 0;
+}
+
+.dc-patents > li {
+	padding: 1.4em 1.6em;
+	margin-bottom: 1.1em;
+	background: var(--dc-white);
+	border: 1px solid rgba(13, 27, 42, 0.07);
+	border-left: 3px solid var(--dc-blue);
+	border-radius: 8px;
+}
+
+.dc-patents > li:last-child { margin-bottom: 0; }
+
+.dc-patents h3 {
+	font-size: 1.06em;
+	line-height: 1.4;
+	margin: 0 0 0.5em 0;
+}
+
+.dc-section .dc-patents .dc-patent-meta {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.5em 0.9em;
+	font-size: 0.86em;
+	line-height: 1.5;
+	color: var(--dc-gray);
+	margin-bottom: 0.8em;
+}
+
+.dc-patents .dc-patent-meta a {
+	font-family: var(--dc-font-title);
+	font-weight: 600;
+	font-size: 1.02em;
+	letter-spacing: 0.02em;
+	color: var(--dc-blue);
+}
+
+.dc-patents .dc-patent-office {
+	font-family: var(--dc-font-title);
+	font-weight: 500;
+	font-size: 0.86em;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	color: var(--dc-navy);
+	background: rgba(27, 79, 156, 0.07);
+	box-shadow: inset 0 0 0 1px rgba(27, 79, 156, 0.18);
+	border-radius: 999px;
+	padding: 0.25em 0.8em;
+}
+
+.dc-section .dc-patents .dc-patent-inv {
+	font-size: 0.86em;
+	line-height: 1.6;
+	color: var(--dc-gray);
+	margin: 0.6em 0 0 0;
+}
+
+/* variante cliccabile di .dc-item, per le card che rimandano a una pagina */
+a.dc-item {
+	display: block;
+	text-decoration: none;
+	transition: transform .2s ease-in-out, box-shadow .2s ease-in-out;
+}
+
+a.dc-item:hover {
+	transform: translateY(-3px);
+	box-shadow: 0 2px 6px rgba(13, 27, 42, 0.1), 0 14px 30px rgba(13, 27, 42, 0.08);
+}
+
+a.dc-item .dc-more {
+	display: inline-block;
+	margin-top: 0.8em;
+	font-family: var(--dc-font-title);
+	font-weight: 600;
+	font-size: 0.85em;
+	color: var(--dc-blue);
+}
+
+a.dc-item .dc-more:after {
+	content: '\2192';
+	display: inline-block;
+	margin-left: 0.4em;
+	transition: transform .2s ease-in-out;
+}
+
+a.dc-item:hover .dc-more:after { transform: translateX(4px); }
+
 /* etichetta di una lista di ambiti: NIS2 · AI Act · GDPR ... */
 .dc-tags {
 	font-family: var(--dc-font-title);
