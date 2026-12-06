@@ -10,6 +10,15 @@ const talks = [
     },
     {
         "Anno": "2026",
+        "Titolo": "L'AI in tre step: conoscenze e competenze sull'Intelligenza Artificiale nelle imprese (docente)",
+        "Evento": "Percorso formativo L'AI in tre step (Cagliari)",
+        "Organizzatore": "GAP Srl – Confindustria Sardegna Meridionale",
+        "Link": "https://www.assindca.it/eventi/ai-in-tre-step",
+        "Video": "",
+        "Slide": ""
+    },
+    {
+        "Anno": "2026",
         "Titolo": "AI: Cosa è vero e cosa è marketing",
         "Evento": "DigitalTalks 2026",
         "Organizzatore": "",
