@@ -1217,12 +1217,17 @@ ul.social li a:hover { top: -2px; }
 
 .dc-essay-head .dc-eyebrow a { color: inherit; text-decoration: none; border: 0; }
 
-.dc-essay-head h1 {
-	max-width: 22em;
-	margin-left: auto;
-	margin-right: auto;
-	line-height: 1.25;
+/* intestazione allineata alla colonna di lettura, non centrata */
+.dc-essay-head { text-align: left; }
+
+.dc-essay-col {
+	max-width: 42.4em;
+	margin: 0 auto;
 }
+
+.dc-essay-head h1 { line-height: 1.25; }
+
+.dc-essay-head p { max-width: none; margin-left: 0; margin-right: 0; }
 
 .dc-essay-head .dc-essay-sub {
 	font-size: 1.15em;
@@ -1310,6 +1315,14 @@ ul.social li a:hover { top: -2px; }
 	font-size: 1.12em;
 	margin: 2em 0 0.5em 0;
 	scroll-margin-top: 5em;
+}
+
+/* testo giustificato con sillabazione (lang="it" sull'article) */
+.dc-essay-body p,
+.dc-essay-body li {
+	text-align: justify;
+	hyphens: auto;
+	-webkit-hyphens: auto;
 }
 
 .dc-essay-body p { margin-bottom: 1.1em; }

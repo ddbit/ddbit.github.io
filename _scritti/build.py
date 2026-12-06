@@ -20,6 +20,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://digitaldavide.me"
+CSS_VERSION = "20261206"  # aggiornare quando cambia brand.css
 
 
 def parse_front(md):
@@ -72,6 +73,8 @@ def chrome(slug, title, desc):
         return re.sub(r'(href|src)="(?!https?:|mailto:|/|#)([^"]+)"', r'\1="/\2"', s)
 
     head, tail = absolutize(head), absolutize(tail)
+    # versione del CSS nel link: evita che il browser usi un brand.css in cache
+    head = re.sub(r'href="/assets/css/brand\.css(\?v=\w+)?"', f'href="/assets/css/brand.css?v={CSS_VERSION}"', head)
     # un solo <article> nella pagina: quello dello scritto (aiuta la modalita' lettura)
     tail = tail.replace('<article id="contact"', '<section id="contact"', 1)
     tail = tail.replace("\t\t\t</article>\n\n\t\t<!-- Scripts -->", "\t\t\t</section>\n\n\t\t<!-- Scripts -->", 1)
@@ -129,12 +132,12 @@ def main(src_path):
 			<main id="scritto">
 			<article class="dc-essay" lang="it">
 				<header class="dc-page-head dc-essay-head">
-					<div class="container">
+					<div class="container"><div class="dc-essay-col">
 						<span class="dc-eyebrow"><a href="/scritti.html">Scritti</a></span>
 						<h1>{html.escape(title)}</h1>
 						<p class="dc-essay-sub">{html.escape(subtitle)}</p>
 						<p class="dc-essay-byline">di <span class="author">{html.escape(author)}</span>{" · <time datetime=\"" + iso + "\">" + html.escape(vdate) + "</time>" if iso else ""}</p>
-					</div>
+					</div></div>
 				</header>
 
 				<div class="wrapper style1">
