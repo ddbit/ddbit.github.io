@@ -1,0 +1,1043 @@
+<!DOCTYPE HTML>
+<html lang="it">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+		<title>Teoria della minimizzazione del rischio medio — Davide Carboni</title>
+		<meta name="description" content="La Teoria della minimizzazione del rischio medio (TMRM) propone un modello interpretativo delle dinamiche evolutive delle comunità umane fondato sull&#x27;esistenza di un&#x27;asimmetria nella valutazione individuale del rischio e delle opportunità." />
+		<link rel="canonical" href="https://digitaldavide.me/scritti/teoria-minimizzazione-rischio-medio.html" />
+
+		<meta property="og:type" content="article" />
+		<meta property="og:locale" content="it_IT" />
+		<meta property="og:site_name" content="Davide Carboni" />
+		<meta property="og:url" content="https://digitaldavide.me/scritti/teoria-minimizzazione-rischio-medio.html" />
+		<meta property="og:title" content="Teoria della minimizzazione del rischio medio" />
+		<meta property="og:description" content="La Teoria della minimizzazione del rischio medio (TMRM) propone un modello interpretativo delle dinamiche evolutive delle comunità umane fondato sull&#x27;esistenza di un&#x27;asimmetria nella valutazione individuale del rischio e delle opportunità." />
+		<meta property="og:image" content="https://digitaldavide.me/images/brand/og-image.png" />
+		<meta property="og:image:width" content="1200" />
+		<meta property="og:image:height" content="630" />
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="twitter:site" content="@digitaldavide" />
+
+		<link rel="icon" href="/favicon.ico" sizes="any" />
+		<link rel="icon" type="image/png" sizes="32x32" href="/images/brand/favicon-32.png" />
+		<link rel="icon" type="image/png" sizes="96x96" href="/images/brand/favicon-96.png" />
+		<link rel="icon" type="image/png" sizes="192x192" href="/images/brand/favicon-192.png" />
+		<link rel="apple-touch-icon" sizes="180x180" href="/images/brand/apple-touch-icon.png" />
+		<meta name="theme-color" content="#0D1B2A" />
+
+		<link rel="stylesheet" href="/assets/css/main.css" />
+		<link rel="stylesheet" href="/assets/css/logos.css" />
+		<link rel="stylesheet" href="/assets/css/brand.css" />
+
+		<script defer src="https://eu.umami.is/script.js" data-website-id="260c6de4-e86b-4601-b0cd-919fa233dbd7"></script>
+		<meta name="author" content="Davide Carboni" />
+		<meta property="article:author" content="Davide Carboni" />
+		<meta property="article:published_time" content="2026-12" />
+		<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Teoria della minimizzazione del rischio medio", "alternativeHeadline": "Dall'asimmetria decisionale individuale all'evoluzione delle strutture sociali", "author": {"@type": "Person", "name": "Davide Carboni", "url": "https://digitaldavide.me/"}, "datePublished": "2026-12", "version": "0.2", "inLanguage": "it", "url": "https://digitaldavide.me/scritti/teoria-minimizzazione-rischio-medio.html", "description": "La Teoria della minimizzazione del rischio medio (TMRM) propone un modello interpretativo delle dinamiche evolutive delle comunità umane fondato sull'esistenza di un'asimmetria nella valutazione individuale del rischio e delle opportunità.", "creativeWorkStatus": "Manuscript preliminare – Working paper"}</script>
+	</head>
+	<body class="is-preload">
+
+		<!-- Nav -->
+			<nav id="nav">
+				<div class="container">
+					<a href="/" class="nav-brand" aria-label="Davide Carboni — home">
+						<img src="/images/brand/mono-dc.png" alt="" />
+						<span class="nav-wordmark">Davide Carboni</span>
+					</a>
+					<ul>
+						<li><a href="/#rischio">Rischio</a></li>
+						<li><a href="/aree.html">Aree</a></li>
+						<li><a href="/approccio.html">Approccio</a></li>
+						<li><a href="/brevetti.html">Brevetti</a></li>
+						<li><a href="/events.html">Talks</a></li>
+						<li><a href="/scritti.html" class="active">Scritti</a></li>
+						<li><a href="/#contact">Contatti</a></li>
+					</ul>
+				</div>
+			</nav>
+
+		<!-- Scritto -->
+			<main id="scritto">
+			<article class="dc-essay" lang="it">
+				<header class="dc-page-head dc-essay-head">
+					<div class="container">
+						<span class="dc-eyebrow"><a href="/scritti.html">Scritti</a></span>
+						<h1>Teoria della minimizzazione del rischio medio</h1>
+						<p class="dc-essay-sub">Dall&#x27;asimmetria decisionale individuale all&#x27;evoluzione delle strutture sociali</p>
+						<p class="dc-essay-byline">di <span class="author">Davide Carboni</span> · <time datetime="2026-12">Dicembre 2026</time></p>
+					</div>
+				</header>
+
+				<div class="wrapper style1">
+					<div class="container">
+						<dl class="dc-essay-meta">
+						<div><dt>Versione</dt><dd>0.2 – Dicembre 2026</dd></div>
+						<div><dt>Denominazione internazionale</dt><dd>Mean Risk Minimization Theory (MRMT)</dd></div>
+						<div><dt>Stato</dt><dd>Manuscript preliminare – Working paper</dd></div>
+						</dl>
+
+						<details class="dc-essay-toc">
+							<summary>Indice</summary>
+<ul>
+<li><a href="#abstract" id="toc-abstract">Abstract</a></li>
+<li><a href="#introduzione" id="toc-introduzione">1. Introduzione</a></li>
+<li><a href="#il-problema-decisionale-elementare" id="toc-il-problema-decisionale-elementare">2. Il problema decisionale elementare</a></li>
+<li><a href="#il-principio-di-asimmetria-decisionale" id="toc-il-principio-di-asimmetria-decisionale">3. Il principio di asimmetria decisionale</a></li>
+<li><a href="#generalizzazione-del-modello-decisionale" id="toc-generalizzazione-del-modello-decisionale">4. Generalizzazione del modello decisionale</a></li>
+<li><a href="#rischio-oggettivo-e-percezione-soggettiva" id="toc-rischio-oggettivo-e-percezione-soggettiva">5. Rischio oggettivo e percezione soggettiva</a></li>
+<li><a href="#il-principio-della-prudenza-endogena" id="toc-il-principio-della-prudenza-endogena">6. Il principio della prudenza endogena</a></li>
+<li><a href="#dallindividuo-alla-comunità" id="toc-dallindividuo-alla-comunità">7. Dall’individuo alla comunità</a></li>
+<li><a href="#misurazione-sperimentale-della-prudenza" id="toc-misurazione-sperimentale-della-prudenza">8. Misurazione sperimentale della prudenza</a></li>
+<li><a href="#la-dimensione-demografica-della-prudenza" id="toc-la-dimensione-demografica-della-prudenza">9. La dimensione demografica della prudenza</a></li>
+<li><a href="#il-problema-dellaggregazione-sociale" id="toc-il-problema-dellaggregazione-sociale">10. Il problema dell’aggregazione sociale</a></li>
+<li><a href="#le-manifestazioni-sociali-della-prudenza" id="toc-le-manifestazioni-sociali-della-prudenza">11. Le manifestazioni sociali della prudenza</a></li>
+<li><a href="#social-prudence-signature" id="toc-social-prudence-signature">12. Social Prudence Signature</a></li>
+<li><a href="#la-prudenza-accumulata" id="toc-la-prudenza-accumulata">13. La prudenza accumulata</a></li>
+<li><a href="#elasticità-sociale-della-prudenza" id="toc-elasticità-sociale-della-prudenza">14. Elasticità sociale della prudenza</a></li>
+<li><a href="#il-principio-di-minimizzazione-emergente-del-rischio-medio" id="toc-il-principio-di-minimizzazione-emergente-del-rischio-medio">15. Il principio di minimizzazione emergente del rischio medio</a></li>
+<li><a href="#esternalità-e-trasferimento-del-rischio" id="toc-esternalità-e-trasferimento-del-rischio">16. Esternalità e trasferimento del rischio</a></li>
+<li><a href="#rischio-dellazione-e-rischio-dellinazione" id="toc-rischio-dellazione-e-rischio-dellinazione">17. Rischio dell’azione e rischio dell’inazione</a></li>
+<li><a href="#il-paradosso-evolutivo-della-prudenza" id="toc-il-paradosso-evolutivo-della-prudenza">18. Il paradosso evolutivo della prudenza</a></li>
+<li><a href="#multidimensionalità-e-rischio-sistemico" id="toc-multidimensionalità-e-rischio-sistemico">19. Multidimensionalità e rischio sistemico</a></li>
+<li><a href="#architettura-complessiva-della-teoria" id="toc-architettura-complessiva-della-teoria">20. Architettura complessiva della teoria</a></li>
+<li><a href="#ipotesi-scientifiche" id="toc-ipotesi-scientifiche">21. Ipotesi scientifiche</a></li>
+<li><a href="#falsificabilità" id="toc-falsificabilità">22. Falsificabilità</a></li>
+<li><a href="#metodologia-e-programma-di-ricerca" id="toc-metodologia-e-programma-di-ricerca">23. Metodologia e programma di ricerca</a></li>
+<li><a href="#relazione-con-le-teorie-esistenti" id="toc-relazione-con-le-teorie-esistenti">24. Relazione con le teorie esistenti</a></li>
+<li><a href="#neutralità-normativa" id="toc-neutralità-normativa">25. Neutralità normativa</a></li>
+<li><a href="#limiti-della-formulazione-preliminare" id="toc-limiti-della-formulazione-preliminare">26. Limiti della formulazione preliminare</a></li>
+<li><a href="#conclusioni" id="toc-conclusioni">27. Conclusioni</a></li>
+<li><a href="#bibliografia-preliminare" id="toc-bibliografia-preliminare">Bibliografia preliminare</a></li>
+</ul>
+						</details>
+
+						<div class="dc-essay-body">
+<h2 id="abstract">Abstract</h2>
+<p>La Teoria della minimizzazione del rischio medio (TMRM) propone un modello interpretativo delle dinamiche evolutive delle comunità umane fondato sull’esistenza di un’asimmetria nella valutazione individuale del rischio e delle opportunità.</p>
+<p>L’ipotesi fondamentale è che gli individui, posti di fronte alla possibilità di modificare il proprio stato, richiedano mediamente che il valore atteso dell’opportunità superi quello del rischio di una quantità positiva, denominata <em>margine di prudenza</em>. Tale margine non è necessariamente costante, ma può dipendere dal patrimonio materiale e immateriale acquisito, dall’età, dalle responsabilità individuali e dall’orizzonte temporale percepito.</p>
+<p>La teoria ipotizza che l’aggregazione di queste preferenze individuali costituisca una forza capace di orientare l’evoluzione delle comunità, manifestandosi progressivamente nelle infrastrutture, nelle istituzioni, nelle norme sociali e nelle organizzazioni.</p>
+<p>Viene introdotta una distinzione tra prudenza individuale, prudenza collettiva, prudenza accumulata e rischio effettivo. Si propone inoltre una metodologia sperimentale per misurare la soglia individuale di accettazione del cambiamento e le sue manifestazioni sociali.</p>
+<p>Infine, la teoria considera la possibilità che un eccesso di prudenza produca effetti controintuitivi, aumentando il rischio derivante dall’inazione e riducendo la capacità adattiva della comunità.</p>
+<p>La TMRM si presenta come un programma di ricerca interdisciplinare, suscettibile di formalizzazione matematica, simulazione computazionale e validazione empirica.</p>
+<p><strong>Parole chiave:</strong> rischio, prudenza, opportunità, teoria dei giochi, comportamento collettivo, demografia, sistemi complessi, evoluzione sociale, rischio dell’inazione.</p>
+<hr />
+<h2 id="introduzione">1. Introduzione</h2>
+<p>Le comunità umane sono sistemi complessi costituiti da individui che prendono continuamente decisioni in condizioni di incertezza.</p>
+<p>Tali decisioni riguardano la salute, il lavoro, la mobilità, gli investimenti, l’educazione, l’adozione delle tecnologie e, più in generale, la possibilità di modificare la propria condizione attraverso l’assunzione di nuovi rischi.</p>
+<p>Ogni decisione implica un confronto, esplicito o implicito, tra le conseguenze negative che potrebbero derivarne e le opportunità che essa potrebbe generare.</p>
+<p>La teoria economica classica ha frequentemente interpretato questo processo attraverso modelli di massimizzazione dell’utilità attesa. L’economia comportamentale ha successivamente evidenziato come gli individui manifestino deviazioni sistematiche rispetto ai modelli decisionali puramente razionali, tra cui l’avversione alle perdite, la preferenza per lo stato corrente e una valutazione non lineare delle probabilità.</p>
+<p>La Teoria della minimizzazione del rischio medio nasce dall’ipotesi che queste caratteristiche individuali non producano soltanto effetti circoscritti alle singole decisioni, ma costituiscano una forza capace di orientare l’evoluzione delle strutture sociali.</p>
+<p>La questione centrale non è quindi stabilire semplicemente se gli individui siano prudenti, ma comprendere quali conseguenze produca la presenza diffusa della prudenza all’interno di una comunità.</p>
+<p>Una strada dotata di barriere protettive, una scuola caratterizzata da procedure di sicurezza, un’impresa che richiede molteplici autorizzazioni prima di effettuare un investimento o una società che adotta lentamente nuove tecnologie potrebbero rappresentare manifestazioni differenti di una medesima dinamica sottostante.</p>
+<p>La prudenza individuale potrebbe sedimentarsi nel tempo, trasformandosi in una proprietà dell’ambiente materiale e istituzionale nel quale operano le generazioni successive.</p>
+<hr />
+<h2 id="il-problema-decisionale-elementare">2. Il problema decisionale elementare</h2>
+<p>Si consideri un individuo posto di fronte alla possibilità di intraprendere un’azione, denominata nel seguito <em>impresa</em>, indipendentemente dalla sua natura economica, professionale o personale.</p>
+<p>Nella formulazione elementare si assumono due possibili esiti, mutuamente esclusivi ed esaustivi:</p>
+<ul>
+<li>un esito negativo, caratterizzato da una probabilità P e da un danno D;</li>
+<li>un esito positivo, caratterizzato da una probabilità 1 − P e da un guadagno G.</li>
+</ul>
+<p>Si definiscono pertanto:</p>
+<p><strong>R = P × D</strong></p>
+<p><strong>O = (1 − P) × G</strong></p>
+<p>Dove R rappresenta il rischio inteso come perdita attesa, mentre O rappresenta l’opportunità intesa come guadagno atteso.</p>
+<p>Assumendo che i guadagni e le perdite siano espressi mediante una metrica comune, il valore atteso netto dell’impresa è:</p>
+<p><strong>V = O − R</strong></p>
+<p>Un agente neutrale rispetto al rischio, in assenza di altri costi e vincoli, dovrebbe intraprendere l’impresa quando:</p>
+<p><strong>O &gt; R</strong></p>
+<p>La TMRM introduce una diversa condizione decisionale, caratterizzata dalla presenza di un margine aggiuntivo.</p>
+<hr />
+<h2 id="il-principio-di-asimmetria-decisionale">3. Il principio di asimmetria decisionale</h2>
+<h3 id="postulato-fondamentale">3.1 Postulato fondamentale</h3>
+<p>Il primo postulato della teoria è che gli individui tendano mediamente a richiedere un surplus di opportunità rispetto al rischio assunto prima di modificare il proprio stato.</p>
+<p>La condizione decisionale individuale diventa:</p>
+<p><strong>O &gt; R + r</strong></p>
+<p>Dove r rappresenta il <em>margine di prudenza individuale</em>.</p>
+<p>In presenza di un margine positivo, l’individuo può rinunciare a un’impresa anche quando questa presenta un valore atteso netto favorevole.</p>
+<p>La regione decisionale:</p>
+<p><strong>R &lt; O ≤ R + r</strong></p>
+<p>viene denominata <em>regione di prudenza</em>.</p>
+<p>All’interno di tale regione, l’opportunità non è sufficiente a determinare l’azione, nonostante il suo valore atteso sia superiore al rischio.</p>
+<h3 id="interpretazione-del-margine-di-prudenza">3.2 Interpretazione del margine di prudenza</h3>
+<p>Il parametro r non rappresenta una componente aggiuntiva del rischio oggettivo.</p>
+<p>Esso rappresenta una soglia comportamentale: la quantità minima di beneficio atteso aggiuntivo che l’individuo richiede per accettare l’incertezza associata al cambiamento.</p>
+<p>Un valore positivo di r indica una preferenza per la conservazione dello stato corrente, relativamente a una decisione caratterizzata da rischio.</p>
+<p>Un valore nullo indica neutralità rispetto al valore atteso.</p>
+<p>Un valore negativo indica la disponibilità ad assumere un’impresa anche in presenza di un valore atteso netto negativo.</p>
+<p>L’ammissione di valori negativi è necessaria affinché l’ipotesi di una prudenza mediamente positiva rimanga empiricamente verificabile.</p>
+<h3 id="esempio">3.3 Esempio</h3>
+<p>Si consideri un’impresa caratterizzata da:</p>
+<ul>
+<li>probabilità di fallimento del 50%;</li>
+<li>danno potenziale di 1.000 unità;</li>
+<li>guadagno potenziale di 1.400 unità.</li>
+</ul>
+<p>Il rischio atteso è pari a 500 e l’opportunità attesa è pari a 700.</p>
+<p>L’impresa presenta quindi un valore atteso positivo di 200.</p>
+<p>Un individuo caratterizzato da un margine di prudenza inferiore a 200 accetterebbe l’impresa. Un individuo caratterizzato da un margine superiore o uguale a 200 la rifiuterebbe.</p>
+<p>La medesima situazione oggettiva può pertanto produrre decisioni differenti.</p>
+<hr />
+<h2 id="generalizzazione-del-modello-decisionale">4. Generalizzazione del modello decisionale</h2>
+<p>La formulazione elementare assume implicitamente che la conservazione dello stato corrente non comporti rischi o opportunità incrementali.</p>
+<p>Nella realtà, anche la mancata azione può produrre conseguenze negative o favorevoli.</p>
+<p>Si considerino due alternative:</p>
+<ul>
+<li>A: intraprendere un cambiamento;</li>
+<li>B: conservare lo stato corrente.</li>
+</ul>
+<p>Ciascuna alternativa è caratterizzata da un proprio rischio e da una propria opportunità.</p>
+<p>La condizione decisionale generalizzata diventa:</p>
+<p><strong>Oₐ − Rₐ &gt; Oᵦ − Rᵦ + r</strong></p>
+<p>Il cambiamento viene intrapreso quando il vantaggio atteso rispetto alla conservazione dello stato corrente supera il margine di prudenza individuale.</p>
+<p>Questa formulazione consente di distinguere l’avversione al rischio dalla preferenza per lo stato corrente, pur riconoscendo che entrambe possono contribuire alla soglia osservata.</p>
+<p>Consente inoltre di rappresentare situazioni nelle quali la mancata azione costituisce una scelta più rischiosa dell’azione stessa.</p>
+<p>Un’impresa che rifiuta l’adozione di una nuova tecnologia, per esempio, potrebbe evitare i rischi immediati associati alla sua introduzione, esponendosi tuttavia a rischi futuri di obsolescenza e perdita di competitività.</p>
+<p>Nelle formulazioni successive, il modello potrà essere esteso a decisioni caratterizzate da molteplici esiti, probabilità incerte e conseguenze distribuite nel tempo.</p>
+<hr />
+<h2 id="rischio-oggettivo-e-percezione-soggettiva">5. Rischio oggettivo e percezione soggettiva</h2>
+<p>Gli individui non necessariamente percepiscono il rischio e l’opportunità in maniera corrispondente ai rispettivi valori attesi oggettivi.</p>
+<p>È possibile introdurre due coefficienti soggettivi:</p>
+<p><strong>Rₛ = αR</strong></p>
+<p><strong>Oₛ = βO</strong></p>
+<p>Dove:</p>
+<ul>
+<li>α rappresenta il coefficiente di valorizzazione soggettiva del rischio;</li>
+<li>β rappresenta il coefficiente di valorizzazione soggettiva dell’opportunità.</li>
+</ul>
+<p>La condizione decisionale diventa:</p>
+<p><strong>βO &gt; αR + r</strong></p>
+<p>La rinuncia a un’impresa può quindi derivare da almeno tre fenomeni distinti:</p>
+<ol type="1">
+<li>Una maggiore percezione del rischio.</li>
+<li>Una minore valorizzazione dell’opportunità.</li>
+<li>Una preferenza aggiuntiva per la conservazione dello stato corrente.</li>
+</ol>
+<p>Questi fenomeni possono produrre decisioni apparentemente equivalenti pur derivando da meccanismi psicologici differenti.</p>
+<p>La soglia osservata sperimentalmente rappresenta inizialmente una misura composita di tali fenomeni. La loro identificazione separata richiede protocolli sperimentali specifici.</p>
+<hr />
+<h2 id="il-principio-della-prudenza-endogena">6. Il principio della prudenza endogena</h2>
+<h3 id="il-ciclo-di-vita-individuale">6.1 Il ciclo di vita individuale</h3>
+<p>La teoria ipotizza che la prudenza non costituisca una proprietà immutabile dell’individuo, ma dipenda dalla sua condizione esistenziale.</p>
+<p>Si individuano almeno tre variabili esplicative fondamentali:</p>
+<ul>
+<li>A: età anagrafica;</li>
+<li>W: patrimonio materiale e immateriale acquisito;</li>
+<li>T: orizzonte temporale futuro percepito.</li>
+</ul>
+<p>Il patrimonio comprende non soltanto la ricchezza economica, ma anche la posizione professionale, la reputazione, le relazioni, la stabilità familiare e le condizioni sociali raggiunte.</p>
+<p>L’orizzonte temporale rappresenta il periodo entro il quale l’individuo ritiene di poter beneficiare delle conseguenze positive delle proprie decisioni o recuperare dalle conseguenze negative.</p>
+<p>Si propone pertanto:</p>
+<p><strong>rᵢ = f(Aᵢ, Wᵢ, Tᵢ, Xᵢ)</strong></p>
+<p>Dove X comprende ulteriori caratteristiche individuali e contestuali.</p>
+<h3 id="giovinezza-e-accumulazione">6.2 Giovinezza e accumulazione</h3>
+<p>Un individuo giovane, caratterizzato da un patrimonio limitato e da un lungo orizzonte temporale, potrebbe attribuire un valore elevato alle opportunità.</p>
+<p>La disponibilità di tempo può aumentare la possibilità percepita di recuperare eventuali perdite, ripetere un’impresa fallita o beneficiare di un investimento nel lungo periodo.</p>
+<p>La limitata presenza di posizioni acquisite può inoltre ridurre il valore attribuito alla conservazione dello stato corrente.</p>
+<h3 id="maturità-e-conservazione">6.3 Maturità e conservazione</h3>
+<p>Un individuo adulto che abbia raggiunto una posizione economica, familiare o professionale consolidata potrebbe sviluppare una maggiore preferenza per la conservazione.</p>
+<p>L’azione non viene più valutata esclusivamente in funzione di ciò che potrebbe generare, ma anche in funzione di quanto potrebbe compromettere.</p>
+<p>L’accumulazione patrimoniale può quindi modificare la funzione decisionale individuale.</p>
+<p>Tale relazione non è necessariamente univoca: un patrimonio maggiore potrebbe anche aumentare la capacità di assorbire le perdite e favorire l’assunzione di rischi.</p>
+<h3 id="vecchiaia-e-contrazione-delle-opportunità">6.4 Vecchiaia e contrazione delle opportunità</h3>
+<p>Un individuo caratterizzato da un orizzonte temporale percepito più breve potrebbe attribuire un valore inferiore alle opportunità i cui benefici si manifestano nel futuro.</p>
+<p>In questo caso, la riduzione della propensione all’azione non deriverebbe necessariamente da una maggiore percezione del rischio, ma da una contrazione del valore soggettivo dell’opportunità.</p>
+<p>La maturità e la vecchiaia potrebbero quindi produrre comportamenti simili attraverso meccanismi differenti.</p>
+<h3 id="formulazione-del-postulato">6.5 Formulazione del postulato</h3>
+<p>Il margine di prudenza individuale dipende, almeno in parte, dalla condizione raggiunta dall’individuo e dalle prospettive future che egli ritiene accessibili.</p>
+<p>Poiché le decisioni individuali contribuiscono a modificare tali condizioni, la prudenza può essere interpretata come una variabile endogena della dinamica evolutiva.</p>
+<p>Le relazioni specifiche tra età, patrimonio, orizzonte temporale e prudenza costituiscono ipotesi empiriche, non assunzioni universali.</p>
+<hr />
+<h2 id="dallindividuo-alla-comunità">7. Dall’individuo alla comunità</h2>
+<h3 id="prudenza-media">7.1 Prudenza media</h3>
+<p>Si consideri una comunità composta da N individui, ciascuno caratterizzato da un margine di prudenza rᵢ.</p>
+<p>La prudenza media della comunità è definita come:</p>
+<p><strong>r̄ = (1/N) Σᵢ rᵢ</strong></p>
+<p>La prima ipotesi statistica della TMRM è che, in condizioni sperimentali definite:</p>
+<p><strong>E[rᵢ] &gt; 0</strong></p>
+<p>Non è necessario che tutti gli individui manifestino un margine positivo. È sufficiente ipotizzare che l’effetto aggregato della distribuzione delle preferenze produca una soglia media positiva.</p>
+<h3 id="normalizzazione">7.2 Normalizzazione</h3>
+<p>Il margine assoluto di prudenza presenta un limite: dipende dall’unità di misura e dall’entità della decisione.</p>
+<p>Per confrontare individui esposti a rischi di diversa dimensione si introduce, per R &gt; 0, un coefficiente relativo di prudenza:</p>
+<p><strong>ρᵢ = rᵢ / R</strong></p>
+<p>La condizione decisionale diventa:</p>
+<p><strong>O &gt; R(1 + ρᵢ)</strong></p>
+<p>Un coefficiente pari a 0,5 indica che l’individuo richiede un’opportunità superiore del 50% al rischio atteso.</p>
+<p>Il coefficiente è adimensionale, ma non necessariamente indipendente dal contesto, dall’entità assoluta del danno o dalle risorse dell’individuo.</p>
+<h3 id="community-prudence-index">7.3 Community Prudence Index</h3>
+<p>Si propone un indice denominato <em>Community Prudence Index</em> (CPI):</p>
+<p><strong>CPI = (1/N) Σᵢ ρᵢ</strong></p>
+<p>L’indice rappresenta il surplus relativo medio di opportunità richiesto dagli individui di una comunità per accettare un’impresa, relativamente a un insieme standardizzato di scenari decisionali.</p>
+<p>Per campioni non uniformi, il CPI dovrà essere calcolato utilizzando opportuni pesi statistici.</p>
+<p>Il CPI non rappresenta una misura della sicurezza della comunità, né del suo rischio effettivo. Rappresenta una misura delle sue preferenze decisionali aggregate.</p>
+<h3 id="distribuzione-della-prudenza">7.4 Distribuzione della prudenza</h3>
+<p>La media non costituisce una descrizione sufficiente della comunità.</p>
+<p>Due popolazioni possono presentare il medesimo CPI pur essendo caratterizzate da distribuzioni profondamente differenti.</p>
+<p>Si introduce quindi la funzione di distribuzione cumulativa:</p>
+<p><strong>Fρ(x) = Pr(ρᵢ ≤ x)</strong></p>
+<p>In presenza di uno scenario comune, la quota teorica di individui disposti ad accettare un’impresa è:</p>
+<p><strong>Pr(azione) = Pr(ρᵢ &lt; O/R − 1)</strong></p>
+<p>La distribuzione della prudenza consente pertanto di costruire una curva di accettazione del cambiamento.</p>
+<p>Tale curva descrive la percentuale della popolazione che sarebbe disposta ad agire in funzione del surplus relativo di opportunità disponibile.</p>
+<hr />
+<h2 id="misurazione-sperimentale-della-prudenza">8. Misurazione sperimentale della prudenza</h2>
+<h3 id="prudence-threshold-test">8.1 Prudence Threshold Test</h3>
+<p>La TMRM propone lo sviluppo di uno strumento sperimentale denominato <em>Prudence Threshold Test</em> (PTT).</p>
+<p>Lo strumento è finalizzato a stimare la soglia alla quale un individuo modifica la propria decisione di fronte a un insieme progressivo di opportunità.</p>
+<p>A ciascun partecipante vengono presentati scenari caratterizzati da probabilità, danni e guadagni definiti.</p>
+<p>Il rischio viene mantenuto costante, mentre il valore dell’opportunità viene progressivamente modificato.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: right;">Rischio atteso</th>
+<th style="text-align: right;">Opportunità attesa</th>
+<th style="text-align: right;">Surplus</th>
+<th>Decisione osservata</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">500</td>
+<td style="text-align: right;">400</td>
+<td style="text-align: right;">−100</td>
+<td>No</td>
+</tr>
+<tr>
+<td style="text-align: right;">500</td>
+<td style="text-align: right;">500</td>
+<td style="text-align: right;">0</td>
+<td>No</td>
+</tr>
+<tr>
+<td style="text-align: right;">500</td>
+<td style="text-align: right;">600</td>
+<td style="text-align: right;">100</td>
+<td>No</td>
+</tr>
+<tr>
+<td style="text-align: right;">500</td>
+<td style="text-align: right;">700</td>
+<td style="text-align: right;">200</td>
+<td>No</td>
+</tr>
+<tr>
+<td style="text-align: right;">500</td>
+<td style="text-align: right;">800</td>
+<td style="text-align: right;">300</td>
+<td>Sì</td>
+</tr>
+<tr>
+<td style="text-align: right;">500</td>
+<td style="text-align: right;">900</td>
+<td style="text-align: right;">400</td>
+<td>Sì</td>
+</tr>
+</tbody>
+</table>
+<p>Nell’esempio, il margine di prudenza individuale è compreso tra 200 incluso e 300 escluso.</p>
+<p>Il coefficiente relativo di prudenza è quindi compreso tra 0,4 e 0,6.</p>
+<p>La stima può essere raffinata attraverso ulteriori decisioni presentate al partecipante.</p>
+<h3 id="dimensioni-sperimentali">8.2 Dimensioni sperimentali</h3>
+<p>Gli scenari dovrebbero variare sistematicamente rispetto a:</p>
+<ul>
+<li>probabilità dell’esito negativo;</li>
+<li>entità del danno;</li>
+<li>entità del guadagno;</li>
+<li>reversibilità della decisione;</li>
+<li>tempo necessario per conseguire il beneficio;</li>
+<li>possibilità di recuperare le perdite;</li>
+<li>disponibilità economica del partecipante;</li>
+<li>conseguenze per soggetti terzi;</li>
+<li>rischio associato alla mancata azione.</li>
+</ul>
+<p>La sperimentazione dovrebbe comprendere sia scenari ipotetici sia decisioni associate a incentivi reali.</p>
+<h3 id="prudenza-multidimensionale">8.3 Prudenza multidimensionale</h3>
+<p>Non è necessariamente corretto assumere che un individuo manifesti il medesimo coefficiente di prudenza in tutti gli ambiti della propria esistenza.</p>
+<p>Un individuo potrebbe essere estremamente prudente nelle decisioni sanitarie e contemporaneamente propenso al rischio nelle decisioni finanziarie.</p>
+<p>Si introduce pertanto un vettore individuale:</p>
+<p><strong>ρᵢ = (ρᵢ₁, ρᵢ₂, …, ρᵢₖ)</strong></p>
+<p>Le componenti possono rappresentare differenti ambiti decisionali, quali salute, economia, mobilità, tecnologia e relazioni sociali.</p>
+<p>L’esistenza di una componente generale della prudenza, comune ai differenti ambiti, costituisce essa stessa un’ipotesi da verificare.</p>
+<h3 id="validazione-dello-strumento">8.4 Validazione dello strumento</h3>
+<p>Il PTT dovrà essere sottoposto a verifiche riguardanti:</p>
+<ul>
+<li>validità di costrutto;</li>
+<li>affidabilità delle misurazioni;</li>
+<li>riproducibilità;</li>
+<li>validità predittiva;</li>
+<li>sensibilità alle variazioni temporali;</li>
+<li>invarianza rispetto alle caratteristiche culturali e demografiche;</li>
+<li>capacità di distinguere prudenza, incomprensione, vincoli economici e percezione soggettiva del rischio.</li>
+</ul>
+<p>L’obiettivo iniziale non è dimostrare la teoria, ma costruire uno strumento che permetta di sottoporla a verifica.</p>
+<hr />
+<h2 id="la-dimensione-demografica-della-prudenza">9. La dimensione demografica della prudenza</h2>
+<p>La composizione demografica di una comunità potrebbe influenzare la distribuzione aggregata delle preferenze decisionali.</p>
+<p>Se il margine individuale di prudenza dipende dall’età, dal patrimonio e dall’orizzonte temporale, allora il CPI di una società dipenderà anche dalla distribuzione di tali caratteristiche nella popolazione.</p>
+<p>Si consideri una funzione di prudenza individuale ρ(A,W,T).</p>
+<p>La prudenza aggregata di una popolazione può essere rappresentata come il valore atteso di tale funzione rispetto alla distribuzione congiunta delle caratteristiche demografiche e patrimoniali.</p>
+<p>La teoria formula quindi una serie di possibili predizioni.</p>
+<p>Una popolazione prevalentemente giovane potrebbe manifestare una maggiore disponibilità alla sperimentazione e all’accumulazione.</p>
+<p>Una popolazione caratterizzata da un patrimonio consolidato potrebbe manifestare una maggiore preferenza per la conservazione delle posizioni acquisite.</p>
+<p>Una popolazione con un orizzonte temporale mediamente più breve potrebbe attribuire un valore inferiore alle opportunità i cui benefici si manifestano nel lungo periodo.</p>
+<h3 id="il-confronto-tra-italia-e-india">9.1 Il confronto tra Italia e India</h3>
+<p>Italia e India costituiscono un possibile caso di studio, essendo caratterizzate da strutture demografiche significativamente differenti.</p>
+<p>La TMRM ipotizza che, isolando gli effetti delle condizioni economiche, culturali e istituzionali, una diversa composizione demografica possa produrre differenti distribuzioni della soglia di accettazione del cambiamento.</p>
+<p>Un confronto empirico dovrebbe prevedere:</p>
+<ul>
+<li>campioni rappresentativi delle popolazioni adulte;</li>
+<li>scenari decisionali comparabili;</li>
+<li>normalizzazione rispetto al potere d’acquisto;</li>
+<li>rilevazione delle condizioni patrimoniali;</li>
+<li>distinzione tra effetti anagrafici e generazionali;</li>
+<li>controllo delle differenze istituzionali e culturali.</li>
+</ul>
+<p>La teoria non assume che una popolazione giovane sia necessariamente meno prudente di una popolazione anziana. Tale relazione rappresenta una predizione condizionata da sottoporre a verifica.</p>
+<hr />
+<h2 id="il-problema-dellaggregazione-sociale">10. Il problema dell’aggregazione sociale</h2>
+<p>L’esistenza di una soglia media positiva di prudenza non implica automaticamente che la società adotti decisioni corrispondenti a tale soglia.</p>
+<p>Gli individui non esercitano tutti la medesima influenza sulle decisioni collettive.</p>
+<p>In una scuola, le decisioni possono dipendere dalla direzione, dagli insegnanti, dalle famiglie e dalle autorità pubbliche.</p>
+<p>In un’impresa, possono dipendere dagli amministratori, dagli azionisti, dai dirigenti e dai finanziatori.</p>
+<p>Nella progettazione delle infrastrutture, possono dipendere dagli organismi tecnici, dalle amministrazioni, dai legislatori e dagli enti regolatori.</p>
+<p>La trasformazione della prudenza individuale in prudenza sociale è quindi mediata dalle strutture decisionali.</p>
+<p>Per ciascun ambito j si può ipotizzare una soglia di prudenza effettiva:</p>
+<p><strong>Πⱼ = Σᵢ wᵢⱼρᵢ</strong></p>
+<p>Dove wᵢⱼ rappresenta il peso decisionale dell’individuo i nell’ambito j, con pesi non negativi e somma unitaria.</p>
+<p>Una comunità potrebbe pertanto presentare una prudenza istituzionale superiore o inferiore a quella rilevata nella popolazione generale.</p>
+<p>Questa distinzione è necessaria per evitare di attribuire direttamente alle preferenze individuali fenomeni che dipendono dalla distribuzione del potere decisionale.</p>
+<hr />
+<h2 id="le-manifestazioni-sociali-della-prudenza">11. Le manifestazioni sociali della prudenza</h2>
+<h3 id="dal-comportamento-individuale-alle-strutture-sociali">11.1 Dal comportamento individuale alle strutture sociali</h3>
+<p>Il secondo nucleo fondamentale della TMRM riguarda la trasformazione della prudenza individuale in strutture osservabili.</p>
+<p>La teoria ipotizza che una parte della prudenza esercitata dagli individui venga incorporata progressivamente nell’organizzazione della comunità.</p>
+<p>Si distinguono due forme di sedimentazione.</p>
+<p><strong>Sedimentazione materiale:</strong> la prudenza viene incorporata in infrastrutture, edifici, dispositivi e sistemi tecnologici.</p>
+<p><strong>Sedimentazione immateriale:</strong> la prudenza viene incorporata in norme, regolamenti, procedure, convenzioni sociali, sistemi assicurativi e strutture organizzative.</p>
+<p>Una barriera stradale, un requisito antisismico, una procedura di autorizzazione o una limitazione delle attività scolastiche possono costituire manifestazioni di precedenti decisioni orientate alla riduzione del rischio.</p>
+<p>La teoria non assume che ogni struttura protettiva derivi dalla prudenza individuale. Le infrastrutture e le istituzioni possono essere determinate da molteplici fattori.</p>
+<h3 id="scuola-ed-educazione">11.2 Scuola ed educazione</h3>
+<p>La prudenza può manifestarsi nel sistema educativo attraverso la regolamentazione delle attività, la sorveglianza degli studenti, la limitazione delle esperienze considerate pericolose e l’introduzione di procedure autorizzative.</p>
+<p>Possibili indicatori comprendono:</p>
+<ul>
+<li>frequenza delle attività extrascolastiche;</li>
+<li>limitazioni delle attività per motivi di sicurezza;</li>
+<li>procedure necessarie per organizzare escursioni;</li>
+<li>tempo dedicato alla gestione documentale dei rischi;</li>
+<li>frequenza degli infortuni per unità di esposizione.</li>
+</ul>
+<p>L’ipotesi è che tali manifestazioni riflettano, almeno in parte, le preferenze di prudenza dei soggetti responsabili delle decisioni.</p>
+<h3 id="mobilità-e-infrastrutture-stradali">11.3 Mobilità e infrastrutture stradali</h3>
+<p>La prudenza può manifestarsi attraverso:</p>
+<ul>
+<li>limiti di velocità;</li>
+<li>barriere protettive;</li>
+<li>attraversamenti pedonali;</li>
+<li>separazione dei flussi di traffico;</li>
+<li>controlli preventivi;</li>
+<li>investimenti in sistemi di sicurezza;</li>
+<li>limitazioni alla circolazione.</li>
+</ul>
+<p>Gli indicatori dovrebbero distinguere la quantità di misure adottate dalla loro efficacia effettiva.</p>
+<p>Una strada caratterizzata da un elevato numero di misure protettive non è necessariamente più sicura di una strada che ne presenta un numero inferiore.</p>
+<h3 id="imprese-e-imprenditorialità">11.4 Imprese e imprenditorialità</h3>
+<p>In ambito economico, la prudenza può manifestarsi attraverso la preferenza per investimenti incrementali, il ricorso alle assicurazioni, la limitazione dell’indebitamento e l’introduzione di procedure decisionali preventive.</p>
+<p>Possibili indicatori comprendono:</p>
+<ul>
+<li>tasso di creazione di nuove imprese;</li>
+<li>rinuncia all’attività imprenditoriale per timore del fallimento;</li>
+<li>investimenti in ricerca ad alta incertezza;</li>
+<li>propensione all’indebitamento;</li>
+<li>investimenti in sicurezza e gestione del rischio;</li>
+<li>numero di livelli autorizzativi;</li>
+<li>tempo necessario per approvare nuovi investimenti.</li>
+</ul>
+<h3 id="pubblica-amministrazione">11.5 Pubblica amministrazione</h3>
+<p>Nelle amministrazioni pubbliche, la prudenza può manifestarsi attraverso controlli preventivi, procedure documentali, molteplicità dei livelli decisionali e requisiti autorizzativi.</p>
+<p>La teoria ipotizza che alcune forme di complessità procedurale possano derivare dalla sedimentazione progressiva di misure introdotte per evitare conseguenze negative.</p>
+<p>La complessità amministrativa può tuttavia dipendere anche da esigenze di trasparenza, coordinamento, legalità, equità e controllo del potere.</p>
+<h3 id="tecnologia-e-innovazione">11.6 Tecnologia e innovazione</h3>
+<p>La prudenza può influenzare la velocità di adozione delle nuove tecnologie.</p>
+<p>Tra le possibili manifestazioni figurano la richiesta di certificazioni, la sperimentazione preliminare, l’adozione graduale e la preferenza per soluzioni consolidate.</p>
+<p>La prudenza può ridurre i rischi associati all’introduzione di tecnologie immature, ma anche ritardare la disponibilità di strumenti capaci di ridurre rischi preesistenti.</p>
+<h3 id="sanità-e-ambiente-costruito">11.7 Sanità e ambiente costruito</h3>
+<p>Nel settore sanitario, la prudenza può manifestarsi attraverso programmi di prevenzione, screening, protocolli clinici e pratiche di medicina difensiva.</p>
+<p>Nell’edilizia può manifestarsi attraverso requisiti strutturali, margini di sicurezza, protezioni antincendio e misure di mitigazione del rischio ambientale.</p>
+<p>Anche in questi ambiti è necessario distinguere la preferenza per la sicurezza dalla disponibilità economica e tecnologica necessaria per implementarla.</p>
+<hr />
+<h2 id="social-prudence-signature">12. Social Prudence Signature</h2>
+<p>Per rappresentare le manifestazioni osservabili della prudenza si propone uno strumento denominato <em>Social Prudence Signature</em> (SPS), o firma sociale della prudenza.</p>
+<p>La SPS è costituita da un vettore di indicatori settoriali:</p>
+<p><strong>SPS = (M₁, M₂, …, Mₖ)</strong></p>
+<p>Ciascuna componente rappresenta una misura, o un insieme di misure, delle manifestazioni della prudenza in un determinato ambito sociale.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Ambito</th>
+<th>Possibile indicatore di prudenza manifestata</th>
+<th>Indicatore di esito</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Scuola</td>
+<td>Limitazioni preventive delle attività</td>
+<td>Infortuni per ora di attività</td>
+</tr>
+<tr>
+<td>Strade</td>
+<td>Investimenti in protezione per chilometro</td>
+<td>Mortalità per distanza percorsa</td>
+</tr>
+<tr>
+<td>Imprese</td>
+<td>Spesa per gestione del rischio</td>
+<td>Perdite operative</td>
+</tr>
+<tr>
+<td>Imprenditorialità</td>
+<td>Rinuncia all’impresa per timore del fallimento</td>
+<td>Creazione, crescita e fallimento delle imprese</td>
+</tr>
+<tr>
+<td>Tecnologia</td>
+<td>Tempo necessario per l’adozione</td>
+<td>Incidenti e perdite da obsolescenza</td>
+</tr>
+<tr>
+<td>Sanità</td>
+<td>Intensità delle misure preventive</td>
+<td>Mortalità e morbilità evitabili</td>
+</tr>
+<tr>
+<td>Amministrazione</td>
+<td>Controlli preventivi per procedimento</td>
+<td>Danni, errori e ritardi</td>
+</tr>
+<tr>
+<td>Edilizia</td>
+<td>Misure di protezione strutturale</td>
+<td>Danni a parità di evento</td>
+</tr>
+</tbody>
+</table>
+<p>La SPS non dovrebbe essere inizialmente ridotta a un unico indice sintetico.</p>
+<p>La rappresentazione multidimensionale consente di verificare se le manifestazioni della prudenza siano correlate tra i differenti ambiti oppure costituiscano fenomeni sostanzialmente indipendenti.</p>
+<p>La validazione della SPS richiederà inoltre di verificare che gli indicatori selezionati non rappresentino semplicemente il livello di ricchezza, sviluppo tecnologico o capacità amministrativa della comunità.</p>
+<hr />
+<h2 id="la-prudenza-accumulata">13. La prudenza accumulata</h2>
+<h3 id="prudenza-come-variabile-di-stato">13.1 Prudenza come variabile di stato</h3>
+<p>La prudenza manifestata nelle strutture sociali potrebbe non dipendere esclusivamente dalle preferenze della popolazione attuale.</p>
+<p>Una comunità eredita infrastrutture, istituzioni e norme prodotte dalle generazioni precedenti.</p>
+<p>Si distingue quindi tra:</p>
+<ul>
+<li><strong>prudenza corrente</strong>, rappresentata dalle preferenze decisionali degli individui contemporanei;</li>
+<li><strong>prudenza accumulata</strong>, rappresentata dalle strutture protettive sedimentate nel corso del tempo.</li>
+</ul>
+<p>Una società potrebbe presentare un patrimonio elevato di misure protettive pur essendo composta da una popolazione attualmente meno prudente.</p>
+<h3 id="modello-dinamico">13.2 Modello dinamico</h3>
+<p>In una prima formulazione, la dinamica della prudenza accumulata nel settore j può essere rappresentata come:</p>
+<p><strong>dMⱼ/dt = Iⱼ(t) − δⱼMⱼ(t)</strong></p>
+<p>Dove:</p>
+<ul>
+<li>Mⱼ rappresenta lo stock di strutture protettive;</li>
+<li>Iⱼ rappresenta il flusso di nuove misure introdotte;</li>
+<li>δⱼ rappresenta il tasso di obsolescenza, rimozione o perdita di efficacia delle misure esistenti.</li>
+</ul>
+<p>Il flusso Iⱼ può dipendere dalla prudenza effettiva dei decisori, dalle risorse disponibili, dalle condizioni tecnologiche, dalle norme e dall’esposizione al rischio.</p>
+<p>Una possibile estensione è:</p>
+<p><strong>Iⱼ(t) = gⱼ(Πⱼ, W, Rⱼ, Zⱼ)</strong></p>
+<p>La prudenza può quindi essere interpretata come una forza che contribuisce a modificare l’ambiente sociale nel tempo.</p>
+<h3 id="memoria-sociale">13.3 Memoria sociale</h3>
+<p>Le strutture protettive possono costituire una forma di memoria collettiva.</p>
+<p>Una generazione può beneficiare di misure introdotte in risposta a eventi negativi che non ha direttamente sperimentato.</p>
+<p>Le istituzioni e le infrastrutture possono pertanto conservare gli effetti delle precedenti decisioni di prudenza anche quando viene meno la percezione originaria del rischio.</p>
+<hr />
+<h2 id="elasticità-sociale-della-prudenza">14. Elasticità sociale della prudenza</h2>
+<p>Per misurare la relazione tra la prudenza aggregata e le sue manifestazioni osservabili, si introduce il concetto di <em>elasticità sociale della prudenza</em>.</p>
+<p>Per un indicatore sociale Xⱼ, quando le grandezze considerate sono positive, si definisce:</p>
+<p><strong>εⱼ = ∂ln(Xⱼ) / ∂ln(CPI)</strong></p>
+<p>L’elasticità rappresenta la sensibilità relativa di un indicatore sociale rispetto a una variazione della prudenza aggregata, mantenendo costanti le altre variabili rilevanti.</p>
+<p>Per esempio, un’elasticità negativa del tasso di creazione delle imprese suggerirebbe che un aumento della prudenza collettiva è associato a una riduzione dell’attività imprenditoriale.</p>
+<p>Un’elasticità positiva degli investimenti in sicurezza suggerirebbe invece che la prudenza favorisce l’introduzione di misure protettive.</p>
+<p>In presenza di valori nulli o negativi del CPI sarà necessario utilizzare misure alternative, come la derivata assoluta o la semi-elasticità.</p>
+<p>La stima di tali relazioni non implica automaticamente un rapporto causale.</p>
+<p>L’identificazione della causalità richiederà il controllo dei fattori confondenti e l’analisi della direzione temporale delle relazioni.</p>
+<hr />
+<h2 id="il-principio-di-minimizzazione-emergente-del-rischio-medio">15. Il principio di minimizzazione emergente del rischio medio</h2>
+<h3 id="definizione-del-rischio-medio">15.1 Definizione del rischio medio</h3>
+<p>Si consideri una comunità composta da N individui.</p>
+<p>Ciascun individuo è caratterizzato da un’esposizione effettiva al rischio Rᵢ(t), definita rispetto a uno specifico dominio, orizzonte temporale e insieme di possibili conseguenze.</p>
+<p>Il rischio medio della comunità è:</p>
+<p><strong>R̄(t) = (1/N) Σᵢ Rᵢ(t)</strong></p>
+<p>Il rischio medio effettivo deve essere mantenuto distinto dal margine medio di prudenza.</p>
+<p>Il primo rappresenta una proprietà dell’esposizione della comunità alle conseguenze negative di eventi incerti.</p>
+<p>Il secondo rappresenta una proprietà delle preferenze decisionali dei suoi membri.</p>
+<h3 id="congettura-macroscopica">15.2 Congettura macroscopica</h3>
+<p>La TMRM ipotizza che, sotto determinate condizioni, la presenza diffusa di un margine positivo di prudenza contribuisca alla riduzione del rischio medio della comunità.</p>
+<p>La formulazione iniziale della congettura è:</p>
+<p><strong>E[R̄(t + Δt) − R̄(t) | S(t) ∈ C] ≤ 0</strong></p>
+<p>Dove S(t) rappresenta lo stato della comunità e C l’insieme delle condizioni di applicabilità della teoria.</p>
+<p>Il passaggio dalla prudenza individuale alla riduzione del rischio collettivo non costituisce una conseguenza matematica immediata.</p>
+<p>Esso rappresenta il principale problema scientifico della TMRM.</p>
+<h3 id="condizioni-di-applicabilità">15.3 Condizioni di applicabilità</h3>
+<p>La dinamica di minimizzazione potrebbe essere favorita da:</p>
+<ul>
+<li>disponibilità di informazioni attendibili;</li>
+<li>osservabilità delle conseguenze delle decisioni;</li>
+<li>interazioni ripetute;</li>
+<li>apprendimento individuale e collettivo;</li>
+<li>conservazione della conoscenza;</li>
+<li>disponibilità di risorse per introdurre misure protettive;</li>
+<li>limitata possibilità di trasferire il rischio verso terzi;</li>
+<li>adeguata considerazione delle conseguenze della mancata azione.</li>
+</ul>
+<p>Queste condizioni dovranno essere definite operativamente e misurate indipendentemente dal risultato osservato.</p>
+<hr />
+<h2 id="esternalità-e-trasferimento-del-rischio">16. Esternalità e trasferimento del rischio</h2>
+<p>La minimizzazione del rischio individuale non coincide necessariamente con quella del rischio collettivo.</p>
+<p>Un individuo può ridurre la propria esposizione trasferendo il rischio verso altri soggetti.</p>
+<p>Un’impresa può ridurre il proprio rischio economico trasferendolo ai fornitori.</p>
+<p>Un’organizzazione può ridurre la responsabilità dei propri decisori introducendo procedure che producono costi e ritardi per gli utenti.</p>
+<p>Un risparmiatore può ridurre il rischio individuale ritirando i propri depositi da un’istituzione finanziaria, contribuendo tuttavia a incrementarne il rischio di collasso.</p>
+<p>La prudenza individuale può quindi produrre almeno quattro differenti risultati:</p>
+<table>
+<thead>
+<tr>
+<th>Effetto</th>
+<th>Rischio individuale</th>
+<th>Rischio collettivo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Riduzione cooperativa</td>
+<td>Diminuisce</td>
+<td>Diminuisce</td>
+</tr>
+<tr>
+<td>Trasferimento</td>
+<td>Diminuisce</td>
+<td>Invariato</td>
+</tr>
+<tr>
+<td>Esternalizzazione dannosa</td>
+<td>Diminuisce</td>
+<td>Aumenta</td>
+</tr>
+<tr>
+<td>Assunzione protettiva</td>
+<td>Aumenta</td>
+<td>Diminuisce</td>
+</tr>
+</tbody>
+</table>
+<p>La teoria deve individuare le condizioni nelle quali prevalgono le dinamiche di riduzione effettiva rispetto a quelle di trasferimento.</p>
+<hr />
+<h2 id="rischio-dellazione-e-rischio-dellinazione">17. Rischio dell’azione e rischio dell’inazione</h2>
+<h3 id="due-categorie-complementari">17.1 Due categorie complementari</h3>
+<p>Una distinzione fondamentale riguarda il rischio derivante dall’intraprendere un’impresa e quello derivante dalla mancata azione.</p>
+<p>Si definiscono:</p>
+<ul>
+<li>Rₐ: rischio associato all’azione;</li>
+<li>Rₙ: rischio associato all’inazione.</li>
+</ul>
+<p>Un aumento della prudenza potrebbe ridurre l’esposizione ad alcune categorie di rischio dell’azione, aumentando tuttavia l’esposizione ai rischi derivanti dalla conservazione dello stato corrente.</p>
+<p>Il rifiuto di un trattamento medico può evitare gli effetti collaterali del trattamento, ma aumentare il rischio di aggravamento della patologia.</p>
+<p>Il rifiuto di un investimento può evitare una perdita finanziaria immediata, ma compromettere la competitività futura.</p>
+<p>La limitazione delle esperienze formative può ridurre alcuni rischi immediati, ma potrebbe produrre conseguenze sfavorevoli sulle capacità future degli individui.</p>
+<h3 id="il-costo-della-prudenza">17.2 Il costo della prudenza</h3>
+<p>Oltre al rischio effettivo, occorre considerare:</p>
+<ul>
+<li>Cₚ: costo delle misure protettive;</li>
+<li>Oₚ: opportunità perdute in conseguenza delle decisioni di prudenza.</li>
+</ul>
+<p>Il costo della prudenza può essere economico, temporale, organizzativo o sociale.</p>
+<p>La valutazione complessiva deve evitare di contabilizzare più volte le medesime conseguenze sotto categorie differenti.</p>
+<p>Una riduzione del rischio non è necessariamente desiderabile quando il costo sostenuto o le opportunità sacrificate risultano sproporzionati.</p>
+<h3 id="prudenza-ottimale">17.3 Prudenza ottimale</h3>
+<p>La TMRM introduce l’ipotesi che la relazione tra prudenza aggregata e rischio complessivo possa essere non monotona.</p>
+<p>Per livelli relativamente bassi di prudenza, un suo incremento potrebbe ridurre l’esposizione a comportamenti pericolosi.</p>
+<p>Per livelli relativamente elevati, un ulteriore incremento potrebbe ridurre la capacità adattiva della comunità e aumentare il rischio dell’inazione.</p>
+<p>Potrebbe quindi esistere, in determinati sistemi, un livello intermedio di prudenza associato a un rischio complessivo inferiore.</p>
+<p>L’esistenza e la posizione di tale livello rappresentano ulteriori ipotesi da verificare empiricamente.</p>
+<hr />
+<h2 id="il-paradosso-evolutivo-della-prudenza">18. Il paradosso evolutivo della prudenza</h2>
+<p>La prudenza può essere interpretata non soltanto come conseguenza delle caratteristiche individuali, ma come parte di un meccanismo di retroazione sociale.</p>
+<p>Si ipotizzi una comunità inizialmente caratterizzata da un’elevata disponibilità all’assunzione di rischi.</p>
+<p>Le iniziative intraprese possono determinare sviluppo economico, accumulazione patrimoniale e consolidamento delle posizioni individuali.</p>
+<p>L’accumulazione potrebbe modificare le preferenze decisionali, aumentando il valore attribuito alla conservazione.</p>
+<p>L’aumento della prudenza potrebbe quindi tradursi nell’introduzione di misure protettive, nella riduzione della sperimentazione e in una maggiore resistenza al cambiamento.</p>
+<p>La progressiva riduzione della capacità di adattamento potrebbe infine generare nuovi rischi.</p>
+<p>Il ciclo ipotizzato è il seguente:</p>
+<ol type="1">
+<li>Ricerca di opportunità.</li>
+<li>Assunzione del rischio.</li>
+<li>Sviluppo e accumulazione.</li>
+<li>Aumento del valore da proteggere.</li>
+<li>Incremento della prudenza.</li>
+<li>Riduzione della sperimentazione.</li>
+<li>Possibile stagnazione e accumulazione di nuovi rischi.</li>
+</ol>
+<p>Questo meccanismo viene denominato <em>paradosso evolutivo della prudenza</em>.</p>
+<p>Una comunità potrebbe aumentare la propria vulnerabilità futura proprio in conseguenza del successo delle precedenti strategie di gestione del rischio.</p>
+<p>Il meccanismo non implica l’esistenza di un ciclo storico inevitabile. Rappresenta una possibile dinamica endogena dei sistemi sociali.</p>
+<hr />
+<h2 id="multidimensionalità-e-rischio-sistemico">19. Multidimensionalità e rischio sistemico</h2>
+<p>Il rischio non costituisce necessariamente una grandezza scalare.</p>
+<p>Una comunità può ridurre il rischio sanitario aumentando quello economico, oppure ridurre il rischio tecnologico sacrificando opportunità di sviluppo.</p>
+<p>Si può rappresentare il rischio individuale mediante un vettore:</p>
+<p><strong>Rᵢ = (Rᵢ₁, Rᵢ₂, …, Rᵢₖ)</strong></p>
+<p>La costruzione di un indicatore complessivo richiede una metrica comune oppure coefficienti espliciti di ponderazione.</p>
+<p>Tali coefficienti introducono scelte valutative che devono essere rese trasparenti.</p>
+<p>Inoltre, la riduzione del rischio medio non implica necessariamente una riduzione del rischio sistemico.</p>
+<p>Una comunità può ridurre l’esposizione individuale adottando una tecnologia uniforme, aumentando tuttavia la probabilità di un fallimento simultaneo dovuto a una dipendenza comune.</p>
+<p>La TMRM deve pertanto distinguere almeno:</p>
+<ul>
+<li>valore medio delle perdite attese;</li>
+<li>distribuzione del rischio nella popolazione;</li>
+<li>concentrazione delle esposizioni;</li>
+<li>correlazione tra rischi individuali;</li>
+<li>probabilità di perdite collettive catastrofiche.</li>
+</ul>
+<p>La minimizzazione del rischio medio rappresenta soltanto una delle possibili proprietà della sicurezza di un sistema sociale.</p>
+<hr />
+<h2 id="architettura-complessiva-della-teoria">20. Architettura complessiva della teoria</h2>
+<p>La TMRM può essere rappresentata mediante cinque livelli concatenati.</p>
+<h3 id="livello-1-individuale">Livello 1 — Individuale</h3>
+<p>Gli individui confrontano rischio e opportunità attraverso una funzione decisionale caratterizzata da un margine di prudenza.</p>
+<h3 id="livello-2-demografico">Livello 2 — Demografico</h3>
+<p>La distribuzione delle caratteristiche individuali determina la distribuzione aggregata delle preferenze decisionali.</p>
+<h3 id="livello-3-organizzativo">Livello 3 — Organizzativo</h3>
+<p>Le strutture di autorità, responsabilità e potere decisionale trasformano le preferenze individuali in decisioni collettive.</p>
+<h3 id="livello-4-materiale-e-istituzionale">Livello 4 — Materiale e istituzionale</h3>
+<p>Le decisioni collettive si sedimentano in infrastrutture, norme, procedure e strutture organizzative.</p>
+<h3 id="livello-5-evolutivo">Livello 5 — Evolutivo</h3>
+<p>Le strutture accumulate modificano il rischio effettivo, le opportunità disponibili, le condizioni patrimoniali e le preferenze delle generazioni successive.</p>
+<p>La teoria assume quindi la forma di un sistema dinamico caratterizzato da retroazioni.</p>
+<p>Le principali variabili sono:</p>
+<table>
+<thead>
+<tr>
+<th>Simbolo</th>
+<th>Grandezza</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>rᵢ</td>
+<td>Margine individuale di prudenza</td>
+</tr>
+<tr>
+<td>ρᵢ</td>
+<td>Coefficiente individuale di prudenza</td>
+</tr>
+<tr>
+<td>CPI</td>
+<td>Prudenza aggregata della popolazione</td>
+</tr>
+<tr>
+<td>Πⱼ</td>
+<td>Prudenza effettiva dei decisori nel settore j</td>
+</tr>
+<tr>
+<td>SPS</td>
+<td>Firma sociale della prudenza</td>
+</tr>
+<tr>
+<td>Mⱼ</td>
+<td>Stock di misure protettive accumulate</td>
+</tr>
+<tr>
+<td>R̄</td>
+<td>Rischio medio effettivo</td>
+</tr>
+<tr>
+<td>Ō</td>
+<td>Opportunità medie disponibili</td>
+</tr>
+<tr>
+<td>Cₚ</td>
+<td>Costo delle misure di prudenza</td>
+</tr>
+<tr>
+<td>Oₚ</td>
+<td>Opportunità perdute</td>
+</tr>
+</tbody>
+</table>
+<p>L’oggetto della teoria è costituito dalle relazioni causali tra tali variabili e dalla loro evoluzione temporale.</p>
+<hr />
+<h2 id="ipotesi-scientifiche">21. Ipotesi scientifiche</h2>
+<p>Le ipotesi iniziali della teoria vengono organizzate in quattro gruppi.</p>
+<h3 id="ipotesi-comportamentali">21.1 Ipotesi comportamentali</h3>
+<p><strong>H1 — Asimmetria decisionale</strong></p>
+<p>Il margine medio di prudenza della popolazione è positivo in scenari decisionali standardizzati.</p>
+<p><strong>H2 — Normalizzazione</strong></p>
+<p>Il coefficiente relativo di prudenza presenta un grado di stabilità sufficiente a consentire confronti tra individui e popolazioni.</p>
+<p><strong>H3 — Trasversalità</strong></p>
+<p>Esiste una componente generale della prudenza osservabile in differenti domini decisionali.</p>
+<h3 id="ipotesi-demografiche">21.2 Ipotesi demografiche</h3>
+<p><strong>H4 — Prudenza endogena</strong></p>
+<p>Il margine di prudenza varia sistematicamente in funzione delle condizioni individuali.</p>
+<p><strong>H5 — Patrimonio acquisito</strong></p>
+<p>A parità di capacità di assorbire le perdite, l’aumento del valore delle posizioni acquisite può incrementare la preferenza per la conservazione.</p>
+<p><strong>H6 — Orizzonte temporale</strong></p>
+<p>La riduzione dell’orizzonte temporale percepito diminuisce la valorizzazione delle opportunità caratterizzate da benefici differiti.</p>
+<p><strong>H7 — Composizione demografica</strong></p>
+<p>La composizione demografica e patrimoniale della popolazione contribuisce a spiegare le differenze nella prudenza aggregata tra comunità.</p>
+<h3 id="ipotesi-sociali">21.3 Ipotesi sociali</h3>
+<p><strong>H8 — Manifestazione</strong></p>
+<p>Una maggiore prudenza effettiva dei decisori è associata a una maggiore introduzione di misure protettive, a parità di altre condizioni.</p>
+<p><strong>H9 — Sedimentazione</strong></p>
+<p>Le misure protettive persistono oltre il periodo nel quale sono state introdotte, costituendo una forma di prudenza accumulata.</p>
+<p><strong>H10 — Trasmissione</strong></p>
+<p>Le strutture protettive ereditate influenzano le condizioni decisionali delle generazioni successive.</p>
+<h3 id="ipotesi-evolutive">21.4 Ipotesi evolutive</h3>
+<p><strong>H11 — Minimizzazione emergente</strong></p>
+<p>Sotto condizioni specificate, la prudenza individuale contribuisce, attraverso la sedimentazione sociale, alla riduzione del rischio medio.</p>
+<p><strong>H12 — Costo della prudenza</strong></p>
+<p>L’aumento della prudenza può comportare costi economici, organizzativi e perdite di opportunità.</p>
+<p><strong>H13 — Saturazione</strong></p>
+<p>In alcuni contesti, oltre una determinata soglia, l’incremento della prudenza può aumentare il rischio dell’inazione.</p>
+<p><strong>H14 — Retroazione evolutiva</strong></p>
+<p>L’accumulazione patrimoniale e istituzionale derivante dalle precedenti decisioni può modificare sistematicamente le preferenze decisionali future.</p>
+<hr />
+<h2 id="falsificabilità">22. Falsificabilità</h2>
+<p>La TMRM intende configurarsi come una proposta scientifica empiricamente falsificabile.</p>
+<p>Non sarebbe sufficiente affermare che le società tendono genericamente, nel lungo periodo, a ridurre il rischio.</p>
+<p>Occorre formulare predizioni quantitative riferite a popolazioni, condizioni e intervalli temporali definiti prima dell’osservazione.</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Ipotesi</th>
+<th>Possibile evidenza contraria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Asimmetria decisionale</td>
+<td>Margine medio nullo o negativo negli scenari previsti</td>
+</tr>
+<tr>
+<td>Trasversalità</td>
+<td>Assenza sistematica di correlazione tra i domini decisionali</td>
+</tr>
+<tr>
+<td>Prudenza endogena</td>
+<td>Assenza di relazioni replicabili con le condizioni individuali</td>
+</tr>
+<tr>
+<td>Effetto demografico</td>
+<td>Incapacità della composizione demografica di spiegare differenze nella prudenza</td>
+</tr>
+<tr>
+<td>Manifestazione sociale</td>
+<td>Assenza di relazione tra prudenza dei decisori e misure introdotte</td>
+</tr>
+<tr>
+<td>Sedimentazione</td>
+<td>Mancanza di persistenza delle strutture protettive</td>
+</tr>
+<tr>
+<td>Minimizzazione emergente</td>
+<td>Incremento sistematico del rischio medio nelle condizioni specificate</td>
+</tr>
+<tr>
+<td>Saturazione</td>
+<td>Assenza dell’effetto previsto del rischio dell’inazione negli ambiti analizzati</td>
+</tr>
+</tbody>
+</table>
+<p>La mancata conferma di una singola ipotesi non comporta necessariamente la confutazione dell’intero quadro teorico.</p>
+<p>La teoria dovrà tuttavia specificare quali ipotesi costituiscano il suo nucleo irrinunciabile e quali rappresentino estensioni accessorie.</p>
+<p>Il nucleo fondamentale è costituito dall’asimmetria decisionale individuale e dalla sua capacità di produrre effetti collettivi misurabili sul rischio effettivo.</p>
+<hr />
+<h2 id="metodologia-e-programma-di-ricerca">23. Metodologia e programma di ricerca</h2>
+<h3 id="fase-1-validazione-del-modello-individuale">Fase 1 — Validazione del modello individuale</h3>
+<p>Sviluppo del Prudence Threshold Test e misurazione sperimentale delle distribuzioni individuali della prudenza.</p>
+<p>Obiettivo: verificare l’esistenza di una soglia media positiva e determinarne la stabilità.</p>
+<h3 id="fase-2-analisi-demografica">Fase 2 — Analisi demografica</h3>
+<p>Studio delle relazioni tra prudenza, età, patrimonio, responsabilità individuali e orizzonte temporale percepito.</p>
+<p>Obiettivo: costruire un modello esplicativo della prudenza individuale.</p>
+<h3 id="fase-3-confronto-tra-comunità">Fase 3 — Confronto tra comunità</h3>
+<p>Somministrazione del PTT a campioni rappresentativi di differenti popolazioni.</p>
+<p>Obiettivo: verificare l’esistenza di differenze sistematiche nella prudenza aggregata e identificarne le determinanti.</p>
+<h3 id="fase-4-misurazione-delle-manifestazioni-sociali">Fase 4 — Misurazione delle manifestazioni sociali</h3>
+<p>Costruzione della Social Prudence Signature mediante indicatori relativi a scuole, imprese, infrastrutture, sanità, amministrazioni e tecnologia.</p>
+<p>Obiettivo: verificare la relazione tra preferenze decisionali e strutture osservabili.</p>
+<h3 id="fase-5-modellazione-causale-e-dinamica">Fase 5 — Modellazione causale e dinamica</h3>
+<p>Analisi dei meccanismi attraverso cui la prudenza individuale e organizzativa modifica il rischio effettivo.</p>
+<p>Obiettivo: identificare le condizioni nelle quali la minimizzazione emergente si verifica oppure viene meno.</p>
+<h3 id="fase-6-simulazione-computazionale">Fase 6 — Simulazione computazionale</h3>
+<p>Costruzione di modelli ad agenti caratterizzati da differenti soglie di prudenza, patrimoni, orizzonti temporali e capacità di apprendimento.</p>
+<p>Gli agenti interagiscono, intraprendono iniziative, accumulano o perdono risorse e contribuiscono alla formazione delle strutture sociali.</p>
+<p>Obiettivo: studiare se emergano spontaneamente configurazioni caratterizzate da una riduzione del rischio medio, senza incorporare tale obiettivo direttamente nelle funzioni decisionali degli agenti.</p>
+<h3 id="fase-7-validazione-longitudinale">Fase 7 — Validazione longitudinale</h3>
+<p>Osservazione delle medesime comunità nel corso del tempo.</p>
+<p>Obiettivo: verificare la sedimentazione della prudenza, le retroazioni evolutive e l’eventuale insorgenza del paradosso della prudenza.</p>
+<hr />
+<h2 id="relazione-con-le-teorie-esistenti">24. Relazione con le teorie esistenti</h2>
+<p>La TMRM si colloca all’intersezione di differenti discipline.</p>
+<p>La teoria dell’utilità attesa fornisce un quadro formale per lo studio delle decisioni in condizioni di rischio.</p>
+<p>La Prospect Theory descrive la valutazione asimmetrica delle perdite e dei guadagni.</p>
+<p>La teoria della razionalità limitata considera le restrizioni cognitive e informative degli agenti.</p>
+<p>Gli studi sullo status quo bias analizzano la preferenza per la conservazione della condizione corrente.</p>
+<p>La teoria del ciclo di vita considera l’evoluzione delle scelte individuali in funzione dell’età e delle risorse disponibili.</p>
+<p>La Socioemotional Selectivity Theory studia il rapporto tra orizzonte temporale percepito e modificazione delle priorità individuali.</p>
+<p>La teoria evolutiva dei giochi e la teoria dei giochi a campo medio forniscono strumenti per rappresentare le interazioni strategiche e le dinamiche emergenti delle popolazioni.</p>
+<p>La teoria dei sistemi complessi adattivi permette di studiare l’emergere di proprietà macroscopiche dall’interazione di agenti autonomi.</p>
+<p>La teoria istituzionale analizza la formazione e l’evoluzione delle strutture che regolano le interazioni sociali.</p>
+<p>La TMRM non rivendica come originali l’avversione al rischio, l’avversione alle perdite o la preferenza per lo stato corrente.</p>
+<p>Il suo potenziale contributo specifico consiste nell’integrazione di tali fenomeni in un modello che colleghi:</p>
+<ol type="1">
+<li>Una soglia individuale misurabile di accettazione del cambiamento.</li>
+<li>La sua distribuzione demografica e patrimoniale.</li>
+<li>La trasformazione delle preferenze in decisioni organizzative.</li>
+<li>La sedimentazione materiale e istituzionale della prudenza.</li>
+<li>L’evoluzione del rischio medio effettivo.</li>
+<li>L’emergere di rischi derivanti dall’eccesso di prudenza.</li>
+</ol>
+<p>L’originalità scientifica di questa integrazione dovrà essere verificata attraverso una revisione sistematica della letteratura.</p>
+<hr />
+<h2 id="neutralità-normativa">25. Neutralità normativa</h2>
+<p>La TMRM nasce come teoria descrittiva ed esplicativa, non come dottrina politica, morale o normativa.</p>
+<p>Affermare che gli individui manifestino una preferenza per la prudenza non implica che tale preferenza sia sempre razionale o socialmente desiderabile.</p>
+<p>Analogamente, affermare che una comunità tenda a ridurre determinate categorie di rischio non implica che debba necessariamente perseguire tale obiettivo.</p>
+<p>L’assunzione del rischio può costituire una condizione essenziale per l’innovazione, l’esplorazione, la libertà individuale, il progresso economico e la capacità di adattamento.</p>
+<p>Una società caratterizzata da un’elevata prudenza potrebbe essere più sicura rispetto ad alcuni fenomeni e contemporaneamente più vulnerabile rispetto ad altri.</p>
+<p>La teoria non attribuisce pertanto un valore morale assoluto né alla prudenza né alla propensione al rischio.</p>
+<hr />
+<h2 id="limiti-della-formulazione-preliminare">26. Limiti della formulazione preliminare</h2>
+<p>La formulazione attuale presenta diversi problemi ancora aperti.</p>
+<p>Il margine di prudenza potrebbe non costituire una grandezza individuale sufficientemente stabile.</p>
+<p>La sua misurazione potrebbe incorporare fenomeni distinti quali avversione alle perdite, preferenza per lo stato corrente, percezione soggettiva delle probabilità e vincoli economici.</p>
+<p>Il rapporto tra età, patrimonio e prudenza potrebbe essere non lineare e fortemente dipendente dal contesto.</p>
+<p>Le manifestazioni sociali della prudenza potrebbero essere determinate in misura prevalente da fattori istituzionali, storici o tecnologici.</p>
+<p>La presenza di infrastrutture protettive potrebbe costituire una risposta a un’esposizione al rischio particolarmente elevata, anziché una manifestazione di maggiore prudenza.</p>
+<p>Le relazioni causali potrebbero inoltre operare in entrambe le direzioni: la prudenza può modificare il rischio, mentre il rischio può modificare la prudenza.</p>
+<p>Infine, la riduzione del rischio medio non è necessariamente una conseguenza dell’avversione individuale al rischio.</p>
+<p>La dimostrazione di tale relazione costituisce il problema centrale della teoria.</p>
+<hr />
+<h2 id="conclusioni">27. Conclusioni</h2>
+<p>La Teoria della minimizzazione del rischio medio propone di interpretare la prudenza individuale come una possibile forza emergente dell’evoluzione sociale.</p>
+<p>Il suo punto di partenza è l’ipotesi che gli individui richiedano mediamente un surplus di opportunità rispetto al rischio assunto prima di accettare un cambiamento.</p>
+<p>Tale surplus, denominato margine di prudenza, può variare in funzione delle condizioni individuali e della percezione delle opportunità future.</p>
+<p>La distribuzione di queste caratteristiche all’interno di una popolazione contribuisce a determinarne le preferenze decisionali aggregate.</p>
+<p>Attraverso le strutture organizzative e istituzionali, le decisioni individuali possono sedimentarsi sotto forma di norme, infrastrutture, procedure e sistemi protettivi.</p>
+<p>La società diventa così un ambiente nel quale le generazioni successive operano all’interno delle conseguenze materiali e immateriali delle precedenti decisioni di prudenza.</p>
+<p>Queste strutture possono ridurre il rischio effettivo, ma possono anche limitare le opportunità e la capacità di adattamento della comunità.</p>
+<p>La prudenza contiene pertanto una possibile contraddizione interna: il suo successo può generare le condizioni per un incremento della vulnerabilità futura.</p>
+<p>Il contributo della TMRM consiste nel proporre un quadro unitario per misurare, modellare e verificare queste dinamiche, partendo dalle preferenze individuali e arrivando all’evoluzione delle strutture sociali.</p>
+<p>La teoria non assume che la storia delle società sia necessariamente orientata verso una progressiva riduzione del rischio.</p>
+<p>Essa formula invece la congettura che la prudenza individuale costituisca una delle forze che concorrono a orientarla.</p>
+<p>L’esistenza, l’intensità, le condizioni di funzionamento e i limiti di tale forza rappresentano l’oggetto del programma di ricerca.</p>
+<hr />
+<h2 id="bibliografia-preliminare">Bibliografia preliminare</h2>
+<ul>
+<li>Arrow, K. J. (1971). <em>Essays in the Theory of Risk-Bearing</em>. Markham Publishing Company.</li>
+<li>Axelrod, R. (1984). <em>The Evolution of Cooperation</em>. Basic Books.</li>
+<li>Beck, U. (1986). <em>Risikogesellschaft: Auf dem Weg in eine andere Moderne</em>. Suhrkamp.</li>
+<li>Carstensen, L. L., Isaacowitz, D. M., Charles, S. T. (1999). Taking time seriously: A theory of socioemotional selectivity. <em>American Psychologist</em>, 54(3), 165–181.</li>
+<li>Falk, A. et al. (2018). Global Evidence on Economic Preferences. <em>The Quarterly Journal of Economics</em>, 133(4), 1645–1692.</li>
+<li>Heal, G., Kunreuther, H. (2003). Interdependent Security. <em>Journal of Risk and Uncertainty</em>, 26, 231–249.</li>
+<li>Holland, J. H. (1995). <em>Hidden Order: How Adaptation Builds Complexity</em>. Addison-Wesley.</li>
+<li>Holt, C. A., Laury, S. K. (2002). Risk Aversion and Incentive Effects. <em>American Economic Review</em>, 92(5), 1644–1655.</li>
+<li>Kahneman, D., Tversky, A. (1979). Prospect Theory: An Analysis of Decision under Risk. <em>Econometrica</em>, 47(2), 263–291.</li>
+<li>Kahneman, D., Knetsch, J. L., Thaler, R. H. (1991). Anomalies: The Endowment Effect, Loss Aversion, and Status Quo Bias. <em>Journal of Economic Perspectives</em>, 5(1), 193–206.</li>
+<li>Lasry, J. M., Lions, P. L. (2007). Mean Field Games. <em>Japanese Journal of Mathematics</em>, 2, 229–260.</li>
+<li>Maynard Smith, J. (1982). <em>Evolution and the Theory of Games</em>. Cambridge University Press.</li>
+<li>Ostrom, E. (1990). <em>Governing the Commons</em>. Cambridge University Press.</li>
+<li>Popper, K. R. (1959). <em>The Logic of Scientific Discovery</em>. Hutchinson.</li>
+<li>Pratt, J. W. (1964). Risk Aversion in the Small and in the Large. <em>Econometrica</em>, 32(1/2), 122–136.</li>
+<li>Samuelson, W., Zeckhauser, R. (1988). Status Quo Bias in Decision Making. <em>Journal of Risk and Uncertainty</em>, 1, 7–59.</li>
+<li>Schelling, T. C. (1978). <em>Micromotives and Macrobehavior</em>. W. W. Norton.</li>
+<li>Simon, H. A. (1955). A Behavioral Model of Rational Choice. <em>The Quarterly Journal of Economics</em>, 69(1), 99–118.</li>
+<li>Von Neumann, J., Morgenstern, O. (1944). <em>Theory of Games and Economic Behavior</em>. Princeton University Press.</li>
+</ul>
+<hr />
+<p><strong>Nota sullo stato della ricerca</strong></p>
+<p>Il presente manuscript costituisce la formulazione preliminare della Teoria della minimizzazione del rischio medio. Le ipotesi, gli indicatori, gli strumenti sperimentali e i modelli matematici proposti non costituiscono risultati empiricamente validati. La pubblicazione ha lo scopo di rendere esplicita la formulazione teorica e definire un programma di ricerca suscettibile di verifica, critica e sviluppo.</p>
+						</div>
+
+						<p class="dc-essay-back"><a href="/scritti.html" class="button small alt">Tutti gli scritti</a></p>
+					</div>
+				</div>
+			</article>
+			</main>
+
+		<!-- Contact -->
+			<section id="contact" class="wrapper style4">
+				<div class="container medium">
+					<img src="/images/brand/logo-dc-reverse.png" alt="Davide Carboni" class="dc-contact-brand" />
+					<header>
+						<h2>Contattami.</h2>
+						<p>Per una consulenza, una valutazione indipendente o un intervento a un evento.</p>
+					</header>
+					<div class="row">
+						<div class="col-12">
+							<ul class="dc-contact-list">
+								<li>
+									<span class="dc-label">Email</span>
+									<a href="mailto:studio@davidecarboni.it">studio@davidecarboni.it</a>
+								</li>
+								<li>
+									<span class="dc-label">Telefono</span>
+									<a href="/tel:+393293547783">+39 329 3547783</a>
+								</li>
+								<li>
+									<span class="dc-label">PEC</span>
+									<a href="mailto:davide.carboni@ingpec.eu">davide.carboni@ingpec.eu</a>
+								</li>
+								<li>
+									<span class="dc-label">Studio</span>
+									Viale La Plaia 15, 09123 Cagliari
+								</li>
+							</ul>
+							<ul class="actions" style="text-align: center;">
+								<li><a href="mailto:studio@davidecarboni.it?subject=Richiesta%20dal%20sito" class="button">Scrivi una email</a></li>
+							</ul>
+						</div>
+						<div class="col-12">
+							<hr />
+							<h3>Dove trovarmi</h3>
+							<ul class="social">
+								<li><a href="https://x.com/digitaldavide" target="_blank" rel="noopener" class="icon brands fa-twitter"><span class="label">X</span></a></li>
+								<li><a href="https://www.linkedin.com/in/davide-carboni-phd-7a510a1/" target="_blank" rel="noopener" class="icon brands fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
+								<li><a href="https://github.com/ddbit" target="_blank" rel="noopener" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
+							</ul>
+							<hr />
+						</div>
+					</div>
+					<footer>
+						<ul id="copyright">
+							<li><strong>Davide Carboni</strong> — Information and Risk Engineer — Digital Risk, Technology &amp; Governance</li>
+							<li>Cyber Risk · AI Risk · Technology Risk · Project &amp; Product Risk · Regulatory Risk</li>
+							<li>Partita IVA 03800580924 — Albo Ingegneri Cagliari, Sez. A n. 7236 —
+								Studio: Viale La Plaia 15, 09123 Cagliari — PEC: davide.carboni@ingpec.eu</li>
+						</ul>
+					</footer>
+				</div>
+			</section>
+
+		<!-- Scripts -->
+			<script src="/assets/js/jquery.min.js"></script>
+			<script src="/assets/js/jquery.scrolly.min.js"></script>
+			<script src="/assets/js/browser.min.js"></script>
+			<script src="/assets/js/breakpoints.min.js"></script>
+			<script src="/assets/js/util.js"></script>
+			<script src="/assets/js/main.js"></script>
+
+	</body>
+</html>
