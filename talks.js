@@ -1,6 +1,15 @@
 const talks = [
     {
         "Anno": "2026",
+        "Titolo": "Le nuove sfide del lavoro digitale: Cybersecurity e protezione digitale (panel, modera Antonio Solinas)",
+        "Evento": "NODI di innovazione: competenze e reti per il lavoro che cambia (Sassari, 27 novembre)",
+        "Organizzatore": "Progetto N.O.D.I.",
+        "Link": "https://www.eventbrite.com/e/biglietti-nodi-di-innovazione-competenze-e-reti-per-il-lavoro-che-cambia-2004759588897",
+        "Video": "",
+        "Slide": ""
+    },
+    {
+        "Anno": "2026",
         "Titolo": "AI: Cosa è vero e cosa è marketing",
         "Evento": "DigitalTalks 2026",
         "Organizzatore": "",
