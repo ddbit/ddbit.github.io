@@ -7,6 +7,9 @@ Il sorgente comincia con titolo (#), sottotitolo (##) e un blocco di metadati
 in grassetto (**Autore:**, **Versione:**, ...). Questi vanno nell'intestazione
 della pagina; il resto, da "## Abstract" in poi, diventa il corpo dell'articolo.
 
+Le formule ($...$ e $$...$$) diventano MathML, senza JavaScript. Se accanto
+all'HTML esiste scritti/<slug>.pdf, la pagina offre anche il download del PDF.
+
 La pagina finisce in scritti/<slug>.html. Navbar e blocco contatti sono presi da
 scritti.html, cosi' restano allineati al resto del sito. La cartella _scritti/
 inizia con underscore e Jekyll non la pubblica.
@@ -20,7 +23,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://digitaldavide.me"
-CSS_VERSION = "20261206"  # aggiornare quando cambia brand.css
+CSS_VERSION = "20261210"  # aggiornare quando cambia brand.css
 
 
 def parse_front(md):
@@ -40,7 +43,7 @@ def parse_front(md):
 def pandoc(body_md):
     tpl = ROOT / "_scritti" / "pandoc.tpl"
     out = subprocess.run(
-        ["pandoc", "-f", "markdown", "-t", "html5", "--toc", "--toc-depth=2",
+        ["pandoc", "-f", "markdown", "-t", "html5", "--mathml", "--toc", "--toc-depth=2",
          "--template", str(tpl), "--wrap=none"],
         input=body_md, capture_output=True, text=True, check=True).stdout
     toc, body = out.split("<!--BODY-->")
@@ -70,7 +73,7 @@ def chrome(slug, title, desc):
 
     # percorsi relativi -> assoluti, la pagina sta in /scritti/
     def absolutize(s):
-        return re.sub(r'(href|src)="(?!https?:|mailto:|/|#)([^"]+)"', r'\1="/\2"', s)
+        return re.sub(r'(href|src)="(?!https?:|mailto:|tel:|/|#)([^"]+)"', r'\1="/\2"', s)
 
     head, tail = absolutize(head), absolutize(tail)
     # versione del CSS nel link: evita che il browser usi un brand.css in cache
@@ -103,6 +106,17 @@ def main(src_path):
     iso = f"{dm.group(2)}-{months[dm.group(1).lower()]}" if dm else ""
     author = meta.get("Autore", "Davide Carboni")
 
+    pdf = ROOT / "scritti" / f"{slug}.pdf"
+    pdf_url = f"/scritti/{slug}.pdf" if pdf.exists() else ""
+    if pdf_url:
+        kb = round(pdf.stat().st_size / 1024)
+        pdf_label = f"Scarica il PDF ({kb} KB)"
+        pdf_head = (f'\t\t\t\t\t\t<p class="dc-essay-actions"><a href="{pdf_url}" class="button small" download>'
+                    f'{pdf_label}</a></p>\n')
+        pdf_back = f'<a href="{pdf_url}" class="button small" download>{pdf_label}</a> '
+    else:
+        pdf_head = pdf_back = ""
+
     ld = {
         "@context": "https://schema.org",
         "@type": "ScholarlyArticle",
@@ -116,6 +130,9 @@ def main(src_path):
         "description": desc,
         "creativeWorkStatus": meta.get("Stato", ""),
     }
+    if pdf_url:
+        ld["encoding"] = {"@type": "MediaObject", "contentUrl": SITE + pdf_url,
+                          "encodingFormat": "application/pdf"}
     head = head.replace("\t</head>",
                         f'\t\t<meta name="author" content="{html.escape(author)}" />\n'
                         f'\t\t<meta property="article:author" content="{html.escape(author)}" />\n'
@@ -137,7 +154,7 @@ def main(src_path):
 						<h1>{html.escape(title)}</h1>
 						<p class="dc-essay-sub">{html.escape(subtitle)}</p>
 						<p class="dc-essay-byline">di <span class="author">{html.escape(author)}</span>{" · <time datetime=\"" + iso + "\">" + html.escape(vdate) + "</time>" if iso else ""}</p>
-					</div></div>
+{pdf_head}					</div></div>
 				</header>
 
 				<div class="wrapper style1">
@@ -154,7 +171,7 @@ def main(src_path):
 {body}
 						</div>
 
-						<p class="dc-essay-back"><a href="/scritti.html" class="button small alt">Tutti gli scritti</a></p>
+						<p class="dc-essay-back">{pdf_back}<a href="/scritti.html" class="button small alt">Tutti gli scritti</a></p>
 					</div>
 				</div>
 			</article>

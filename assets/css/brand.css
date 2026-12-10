@@ -1367,6 +1367,15 @@ ul.social li a:hover { top: -2px; }
 
 .dc-essay-back { margin-top: 3em; }
 
+.dc-essay-back .button { margin: 0 0.5em 0.6em 0; }
+
+/* download del PDF nell'intestazione */
+.dc-essay-head .dc-essay-actions { margin-top: 1.4em; }
+
+/* formule (MathML generato da pandoc) */
+.dc-essay-body math { font-size: 1.08em; }
+.dc-essay-body math[display="block"] { margin: 1.1em 0 1.4em 0; overflow-x: auto; overflow-y: hidden; }
+
 @media screen and (max-width: 736px) {
 	.dc-essay .wrapper { padding: 2.4em 0 3em 0; }
 	.dc-essay-body { font-size: 1em; line-height: 1.75; }
